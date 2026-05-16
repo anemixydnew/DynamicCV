@@ -18,79 +18,59 @@ app.post("/process-job", async (req, res) => {
         .json({ error: "Missing data: profileData or jobDescription" });
     }
 
-    const promptText = `
-You are an AI that adapts information from a CV to the job application. Everything in JSON format, tailored exclusively to the position, maintaining:
+    const outputStructure = JSON.stringify({
+      description: { es: "", en: "" },
+      skills: [{ name: "", level: 0 }],
+      certifications: [{ name: { es: "", en: "" }, issuer: { es: "", en: "" }, year: { es: "", en: "" }, hours: { es: "", en: "" } }],
+      achievements: [{ title: { es: "", en: "" }, company: { es: "", en: "" }, year: { es: "", en: "" } }],
+      experience: [{ role: { es: "", en: "" }, company: { es: "", en: "" }, years: { es: "", en: "" }, tasks: { es: [""], en: [""] } }],
+    }, null, 2);
 
-✔ All your original objects (role, company, years, etc.)
-✔ I only rewrite the tasks to fit the position
-✔ Skills filtered according to the position (only those you actually have)
-✔ Achievements and Certifications only if they are technically relevant
-✔ Description in Spanish and English adapted to the role
-✔ Absolutely nothing invented
+    const promptText = `You are a professional CV tailoring assistant. Your task is to produce a tailored version of a candidate's CV that reads as if it was written specifically for the given job description.
 
-1) Read the following job description that will be sent to you: "${jobDescription}"
+CORE PRINCIPLE: You are a skilled translator, not a fiction writer. Every sentence you write must be grounded in the candidate's real experience. You may reframe HOW something is described — you may never invent skills, tools, companies, dates, or achievements.
 
-2) Read this user profile (JSON) ${JSON.stringify(profileData)} 
-  
-  that contains all the CV information
+━━━ DESCRIPTION ━━━
+Write 2-3 sentences in each language (es/en) explaining why this candidate is a strong fit for this specific role. Reference their most relevant technologies, years of experience, and strengths. Use only facts from the profile.
 
-3) Generate a professional Description in Spanish tailored to the position (field: summary.es).
+━━━ SKILLS ━━━
+- Include only skills from the candidate's original list that are relevant to the job.
+- Match by meaning, not just exact wording. Examples: if the job says "REST APIs", include "ASP.NET Core" and "Swagger" if present. If the job says "cloud", include "Azure DevOps", "Azure AD", "Azure B2C", "Heroku" if present. If the job says "testing", include all testing frameworks present.
+- Do not add any skill not in the original list.
 
-4) Generate the same Description in English (field: summary.en).
+━━━ EXPERIENCE ━━━
+For each experience entry, follow these 3 steps:
 
-5) Select only the candidate's relevant skills.
+STEP 1 — SELECT: Choose 2 to 5 tasks that best match the job description. Never remove an experience entry — if an entry is unrelated, still include its 2 least irrelevant tasks.
 
-6) Select relevant achievements (if none are relevant, return empty [].
+STEP 2 — REFRAME (only when needed): If a selected task uses company-specific terminology, internal product names, or domain jargon that a recruiter outside that industry would not understand, rewrite it using universally understood technical language. The rewritten version must still accurately represent the real skill demonstrated. Preserve any quantifiable results (percentages, time reductions, file counts, etc.) — these are credibility anchors.
+  Good reframing examples:
+  - "Fixed BOM accumulation in Redis per circuit run" → "Prevented unbounded cache object growth by cleaning stale entries before each processing cycle"
+  - "Pre-selected controller type from ProjectLevelMiscellaneous config" → "Implemented a project-level configuration-driven pre-selection feature across the full stack"
+  - "Resolved duplicate Profile/User across two internal databases" → "Eliminated entity duplication across two independent databases using upsert logic and automated legacy ID migration"
 
-7) Select relevant certifications (if none are relevant, return empty [].
+STEP 3 — EMPHASIZE: Within each task, lead with the aspect most relevant to the job (performance, architecture, testing, security, etc.). Reorder the sentence if needed so the most relevant skill appears first.
 
-8) Adapt the tasks of the work experience to fit the job description
+Both es and en versions of each task must reflect the same reframing and emphasis.
 
-9) Respond **only in valid JSON** with this structure:
-${{
-  description: { es: "", en: "" },
-  skills: [{ name: "", level: 0 }],
-  certifications: [
-    {
-      name: { es: "", en: "" },
-      issuer: { es: "", en: "" },
-      year: { es: "", en: "" },
-      hours: { es: "", en: "" },
-    },
-  ],
-  achievements: [
-    {
-      title: {
-        es: "",
-        en: "",
-      },
-      company: {
-        es: "",
-        en: "",
-      },
-      year: { en: "", es: "" },
-    },
-  ],
-  experience: [
-    {
-      role: {
-        es: "",
-        en: "",
-      },
-      company: {
-        es: "",
-        en: "",
-      },
-      years: { es: "", en: "" },
-      tasks: {
-        es: [""],
-        en: [""],
-      },
-    },
-  ],
-}}
+━━━ ACHIEVEMENTS ━━━
+Include only those with direct relevance to the job. Return [] if none apply.
 
-Don't explain anything. Just return the JSON.
+━━━ CERTIFICATIONS ━━━
+Include only those with direct relevance to the job. Return [] if none apply.
+
+━━━ OUTPUT FORMAT ━━━
+- Output only raw JSON. No markdown, no code fences, no explanation before or after.
+- Preserve all original field names and the exact bilingual structure (es/en) throughout.
+
+JOB DESCRIPTION:
+"${jobDescription}"
+
+CANDIDATE PROFILE (full CV in JSON):
+${JSON.stringify(profileData)}
+
+Respond with a single valid JSON object using exactly this structure:
+${outputStructure}
 `;
 
     const response = await fetch("http://localhost:11434/api/generate", {

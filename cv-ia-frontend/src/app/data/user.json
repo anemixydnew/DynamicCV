@@ -27,6 +27,7 @@
     { "name": "Jest", "level": 60 },
     { "name": "NUnit", "level": 70 },
     { "name": "XUnit", "level": 70 },
+    { "name": "MS Test", "level": 75 },
     { "name": "SpecFlow / Gherkin", "level": 70 },
     { "name": "MongoDB", "level": 30 },
     { "name": "SQLite", "level": 80 },
@@ -37,20 +38,28 @@
     { "name": "Autocad", "level": 50 },
     { "name": "Autocad Plant 3D", "level": 50 },
     { "name": "Angular", "level": 60 },
+    { "name": "Material UI", "level": 75 },
+    { "name": "Semantic UI", "level": 70 },
     { "name": "Node.js", "level": 70 },
     { "name": "Unity 3D", "level": 80 },
+    { "name": "PlayFab", "level": 65 },
     { "name": ".NET", "level": 80 },
     { "name": ".NET Core", "level": 80 },
     { "name": "Redis", "level": 80 },
     { "name": "Redux", "level": 80 },
     { "name": "SignalR", "level": 80 },
     { "name": "Entity Framework", "level": 80 },
+    { "name": "LINQ", "level": 80 },
+    { "name": "MediatR", "level": 75 },
+    { "name": "AutoMapper", "level": 75 },
     { "name": "Bitbucket", "level": 80 },
     { "name": "SourceTree", "level": 80 },
     { "name": "GitLab", "level": 85 },
     { "name": "Git / GitHub", "level": 90 },
     { "name": "TestLink", "level": 10 },
     { "name": "Azure B2C", "level": 30 },
+    { "name": "Azure AD", "level": 70 },
+    { "name": "Scrum", "level": 85 },
     { "name": "Trello", "level": 90 },
     { "name": "Jira", "level": 90 },
     { "name": "Integration test", "level": 50 },
@@ -59,6 +68,9 @@
     { "name": "Docker", "level": 10 },
     { "name": "Arduino", "level": 40 },
     { "name": "Linux", "level": 50 },
+    { "name": "Wireshark", "level": 60 },
+    { "name": "Packet Tracer", "level": 65 },
+    { "name": "GeoGebra", "level": 60 },
     { "name": "PyCharm", "level": 30 },
     { "name": "NetBeans", "level": 40 },
     { "name": "Heroku", "level": 80 },
@@ -115,14 +127,22 @@
       "years": { "es": "09/02/2026 - Actualmente", "en": "09/02/2026 - Currently" },
       "tasks": {
         "es": [
-          "Impartí cursos de Algebra lineal, Algebra Geometrica y Analitica II, Fisica I para las carreras de Sistemas, Electronica y Biomedica.",
-          "Enseñe conceptos fundamentales de álgebra, geometría y física, aplicando metodologías activas para fomentar la participación y comprensión de los estudiantes.",
-          "Diseñé y evalué ejercicios prácticos y proyectos que integran teoría y aplicación, utilizando herramientas como GeoGebra para visualización matemática y simulaciones físicas."
+          "Impartí cursos de Álgebra Lineal, Álgebra Geométrica y Analítica II y Física I para carreras de Sistemas, Electrónica e Ingeniería Biomédica.",
+          "Integré herramientas de visualización matemática (GeoGebra) en el aula para facilitar la comprensión de conceptos abstractos como transformaciones lineales y geometría analítica.",
+          "Diseñé materiales didácticos y evaluaciones alineadas a competencias específicas de cada carrera de ingeniería.",
+          "Apliqué metodologías activas de enseñanza basadas en competencias para fomentar la participación, el razonamiento lógico y la resolución de problemas.",
+          "Desarrollé ejercicios prácticos y proyectos integradores que conectan la teoría matemática con aplicaciones reales en sistemas y electrónica.",
+          "Realicé seguimiento individualizado del desempeño estudiantil, implementando estrategias de refuerzo para mejorar los indicadores de aprobación.",
+          "Coordiné con el área académica para actualizar contenidos curriculares acorde a las tendencias tecnológicas y necesidades del mercado laboral."
         ],
         "en": [
-          "Taught courses in Linear Algebra, Geometric and Analytic Algebra II, and Physics I for Systems, Electronics, and Biomedical Engineering programs.",
-          "Taught fundamental concepts of algebra, geometry, and physics, applying active methodologies to encourage student participation and understanding.",
-          "Designed and evaluated practical exercises and projects that integrate theory and application, using tools like GeoGebra for mathematical visualization and physical simulations."
+          "Taught Linear Algebra, Geometric and Analytic Algebra II, and Physics I for Systems, Electronics, and Biomedical Engineering programs.",
+          "Integrated mathematical visualization tools (GeoGebra) into the classroom to support understanding of abstract concepts such as linear transformations and analytic geometry.",
+          "Designed instructional materials and competency-aligned assessments tailored to each engineering program.",
+          "Applied active, competency-based teaching methodologies to foster student participation, logical reasoning, and problem-solving in engineering contexts.",
+          "Developed practical exercises and integrative projects connecting mathematical theory to real-world applications in systems and electronics engineering.",
+          "Monitored individual student performance and implemented reinforcement strategies to improve pass rates.",
+          "Coordinated with the academic department to update curriculum content in line with technological trends and labor market demands."
         ]
       }
     },
@@ -138,14 +158,20 @@
       "years": { "es": "09/02/2026 - Actualmente", "en": "09/02/2026 - Currently" },
       "tasks": {
         "es": [
-          "Impartí cursos de Taller de Sistemas Operativos y Redes de computadoras I",
-          "Enseñe ensamblado de redes y protocolos de comunicación, utilizando herramientas como Wireshark para análisis de tráfico.",
-          "Gestione el uso de diversos Sistemas Operativos (Linux, Windows) en entornos de laboratorio para prácticas de redes y administración de sistemas."
+          "Impartí cursos de Taller de Sistemas Operativos y Redes de Computadoras I, cubriendo administración de sistemas Linux y Windows y protocolos de comunicación.",
+          "Utilicé Wireshark para el análisis de tráfico de red en sesiones prácticas de laboratorio, reforzando la comprensión de protocolos TCP/IP y diagnóstico de redes.",
+          "Configuré y administré entornos de laboratorio multi-sistema operativo para prácticas de redes, servicios e infraestructura TI.",
+          "Diseñé prácticas de ensamblado y configuración de redes LAN, incluyendo asignación de IPs, subnetting y configuración de switches y routers.",
+          "Elaboré guías de laboratorio y materiales de apoyo para el trabajo autónomo de los estudiantes fuera del horario de clases.",
+          "Evalué habilidades técnicas mediante pruebas prácticas de configuración de sistemas y diagnóstico de fallos en entornos reales."
         ],
         "en": [
-          "Taught courses in Operating Systems Workshop and Computer Networks I.",
-          "Taught network assembly and communication protocols, using tools like Wireshark for traffic analysis.",
-          "Managed the use of various Operating Systems (Linux, Windows) in laboratory environments for network and system administration practices."
+          "Taught Operating Systems Workshop and Computer Networks I, covering Linux and Windows system administration and communication protocols.",
+          "Used Wireshark for network traffic analysis in hands-on lab sessions, reinforcing students' understanding of TCP/IP protocols and network diagnostics.",
+          "Set up and administered multi-OS lab environments for network configuration, service management, and IT infrastructure troubleshooting.",
+          "Designed LAN assembly and configuration exercises including IP addressing, subnetting, and switch/router configuration.",
+          "Created lab guides and supplementary materials enabling students to practice independently outside class hours.",
+          "Assessed students' technical skills through practical exams on system configuration and fault diagnosis in real environments."
         ]
       }
     },
@@ -161,18 +187,28 @@
       "years": { "es": "01/02/2023 - Actualmente", "en": "02/01/2023 - Currently" },
       "tasks": {
         "es": [
-          "Impartí cursos de Análisis de Algoritmos, Calidad de Software, Diseño de Compiladores, Ingeniería de Software y Taller de Base de Datos.",
-          "Entrené equipos para competencias de programación ICPC, enfocándome en optimización de algoritmos y tiempos de compilación.",
-          "Evalué y asesoré proyectos de grado (pregrado y postgrado), utilizando metodologías ágiles y control de versiones con GitHub.",
-          "Diseñé estrategias de enseñanza basadas en competencias, utilizando herramientas como Trello para gestión de proyectos de estudiantes.",
-          "Supervisé pruebas unitarias, de integración y automatización (Selenium) en proyectos académicos, garantizando la calidad del software."
+          "Impartí cursos de Análisis de Algoritmos, Calidad de Software, Diseño de Compiladores, Ingeniería de Software y Taller de Base de Datos, aplicando metodologías ágiles con Scrum.",
+          "Diseñé y supervisé proyectos de software académicos completos, guiando a los estudiantes desde el análisis de requerimientos hasta el despliegue con buenas prácticas de ingeniería.",
+          "Entrené equipos universitarios para competencias de programación ICPC, con experiencia directa como competidora clasificada a nivel sudamericano (2015, 2016, 2017), con énfasis en optimización de algoritmos.",
+          "Evalué y asesoré proyectos de grado de pregrado y posgrado, guiando el uso de GitHub, Azure DevOps para CI/CD, y Jira y Trello para gestión de proyectos.",
+          "Supervisé la implementación de pruebas unitarias, de integración y automatización con Selenium WebDriver y SpecFlow/Gherkin en proyectos académicos.",
+          "Enseñé diseño e implementación de compiladores, incluyendo análisis léxico, sintáctico y semántico, generación de código intermedio y técnicas de optimización.",
+          "Impartí fundamentos de calidad de software: métricas, estándares ISO/IEEE, técnicas de revisión de código y metodologías de pruebas.",
+          "Desarrollé material didáctico sobre estructuras de datos, complejidad algorítmica y paradigmas de programación aplicados a problemas reales de ingeniería.",
+          "Organicé y participé en eventos académicos internacionales sobre tendencias en IA, MCP Servers y detección de errores en Pull Requests, fortaleciendo la vinculación entre academia e industria.",
+          "Apliqué evaluación basada en competencias con rúbricas técnicas para medir habilidades de diseño de sistemas, codificación y testing en estudiantes de ingeniería."
         ],
         "en": [
-          "Taught courses in Algorithm Analysis, Software Quality, Compiler Design, Software Engineering, and Database Workshop.",
-          "Trained teams for ICPC programming competitions, focusing on algorithm optimization and compilation times.",
-          "Evaluated and supervised undergraduate and graduate thesis projects, applying agile methodologies and GitHub for version control.",
-          "Designed competency-based teaching strategies, using tools like Trello for student project management.",
-          "Oversaw unit, integration, and automation testing (Selenium) in academic projects to ensure software quality."
+          "Taught Algorithm Analysis, Software Quality, Compiler Design, Software Engineering, and Database Workshop, applying competency-based strategies and agile methodologies with Scrum.",
+          "Designed and supervised complete academic software projects, guiding students from requirements analysis through deployment following software engineering best practices.",
+          "Trained university teams for ICPC programming competitions, drawing on direct experience as a South American regional qualifier (2015, 2016, 2017), with a focus on algorithm optimization.",
+          "Evaluated and supervised undergraduate and graduate thesis projects, guiding the use of GitHub, Azure DevOps for CI/CD, and Jira and Trello for project management.",
+          "Oversaw the implementation of unit, integration, and automation testing using Selenium WebDriver and SpecFlow/Gherkin in academic projects.",
+          "Taught compiler design and implementation, including lexical analysis, parsing, semantic analysis, intermediate code generation, and optimization techniques.",
+          "Delivered software quality fundamentals: metrics, ISO/IEEE standards, code review techniques, and software testing methodologies.",
+          "Developed instructional materials on data structures, algorithmic complexity, and programming paradigms applied to real engineering problems.",
+          "Organized and participated in international academic events on AI trends, MCP Servers, and Pull Request error detection, bridging academia and industry.",
+          "Applied competency-based assessment with technical rubrics to evaluate system design, coding, and testing skills in engineering students."
         ]
       }
     },
@@ -185,22 +221,52 @@
       "years": { "es": "01/02/2023 - Actualmente", "en": "02/01/2023 - Currently" },
       "tasks": {
         "es": [
-          "Desarrollé APIs RESTful robustas con .NET Core y Entity Framework, aplicando principios SOLID y Clean Architecture.",
-          "Implementé interfaces de usuario dinámicas y escalables usando React.js, Redux, Material UI y JointJS.",
-          "Diseñé y gestioné bases de datos SQL Server y SQLite, optimizando el rendimiento y asegurando la integridad de los datos.",
-          "Integré la autenticación de usuarios mediante Azure B2C y gestioné la seguridad con tokens JWT.",
-          "Implementé comunicación en tiempo real utilizando SignalR y gestioné datos en caché con Redis para mejorar la latencia.",
-          "Aseguré la calidad del código mediante pruebas unitarias (Jasmine, Jest, MS Test) y automatización de pruebas (Selenium, Specflow, Gherkin).",
-          "Utilicé metodologías Scrum con Jira para la gestión de proyectos y GitHub/Azure DevOps para CI/CD."
+          "Desarrollé APIs RESTful robustas con .NET Core y Entity Framework, aplicando principios SOLID, Clean Architecture y documentación con Swagger, garantizando escalabilidad y mantenibilidad del código.",
+          "Implementé interfaces de usuario dinámicas y escalables con React.js, Redux, Material UI y JointJS, priorizando la experiencia de usuario y aplicando criterios de diseño UX/UI con apoyo de Figma.",
+          "Diseñé y gestioné bases de datos relacionales en SQL Server y SQLite, optimizando consultas, creando procedimientos almacenados y asegurando la integridad referencial de los datos.",
+          "Integré autenticación de usuarios mediante Azure B2C y Azure AD con tokens JWT y flujos OAuth, garantizando acceso seguro y control de identidad en los sistemas.",
+          "Implementé comunicación en tiempo real con SignalR y gestión de datos en caché con Redis, mejorando la latencia y la experiencia de usuario en aplicaciones de alta concurrencia.",
+          "Garanticé la calidad del software mediante pruebas unitarias con Jest y MS Test, y automatización de pruebas end-to-end con Selenium WebDriver y SpecFlow/Gherkin.",
+          "Gestioné proyectos con metodología Scrum en Jira, control de versiones en GitHub y pipelines de CI/CD en Azure DevOps, obteniendo reconocimiento formal por compromiso y trabajo en equipo.",
+          "Identifiqué y resolví timeouts críticos HTTP 504 con uso de CPU al 94% en una API .NET Core, analizando trazas de logs estructurados y aislando el cuello de botella sin herramientas de profiling externas.",
+          "Eliminé patrones N+1 de llamadas a microservicios de datos aplicando hoisting de consultas fuera de bucles de procesamiento, reduciendo múltiples llamadas por operación a una sola y mejorando drásticamente el rendimiento de endpoints críticos.",
+          "Optimicé la serialización de objetos en Redis eliminando formato innecesario en la serialización JSON, reduciendo el tamaño del payload entre un 40–50% y el tiempo de procesamiento de varios minutos a segundos.",
+          "Diagnostiqué y corregí un bucle infinito en un algoritmo de traversal de grafos de datos donde la variable de recorrido no avanzaba, causando CPU sostenida sin progreso ni errores visibles en los logs.",
+          "Corregí múltiples NullReferenceException en handlers CQRS implementados con MediatR, aplicando null guards, operadores de propagación nula (?.) e inicialización defensiva (??=) en cadenas de acceso a objetos anidados.",
+          "Resolví una condición de carrera en un handler de procesamiento paralelo eliminando campos mutables compartidos a nivel de clase entre hilos, separando el manejo de errores en bloques try/catch por responsabilidad independiente.",
+          "Depuré y corregí URLs malformadas en endpoints JavaScript de React que generaban query strings inválidos, y doble acceso a propiedades en thunks de Redux que retornaban undefined y propagaban valores vacíos en cascada.",
+          "Diseñé e implementé lógica upsert en handlers .NET Core para prevenir duplicación de entidades entre dos bases de datos SQL Server independientes, con migración automática de IDs legados al identificador correcto.",
+          "Desarrollé una guía de limpieza transaccional en múltiples fases para SQL Server con registros históricos duplicados, utilizando CTEs, ROW_NUMBER(), control de FK constraints y transacciones explícitas para garantizar integridad referencial.",
+          "Desarrollé funcionalidades full-stack implementando el flujo CQRS completo (Query → Handler → Repository → Microservicio → Redis) desde componentes React hasta SQL Server, utilizando MediatR y AutoMapper.",
+          "Implementé la persistencia en tiempo real de configuraciones de usuario desde componentes React mediante llamadas REST al backend, garantizando consistencia entre el estado en caché y las operaciones de reprocesamiento posteriores.",
+          "Centralicé constantes y métodos de conversión en clases compartidas entre capas del backend, eliminando duplicación en múltiples archivos y estandarizando comparaciones con StringComparison.OrdinalIgnoreCase.",
+          "Implementé el flujo completo de nuevas columnas de base de datos a través de múltiples capas en proyectos .NET Core, extrayendo identificadores de usuario desde claims JWT del request HTTP entrante.",
+          "Corregí fallos silenciosos en flujos de carga de datos en React donde excepciones de red eran capturadas incorrectamente como datos vacíos, protegiendo la experiencia de usuario ante fallos de conectividad.",
+          "Agregué manejo de excepciones HTTP con logging estructurado en repositorios de infraestructura .NET Core que consumen servicios externos, convirtiendo fallos silenciosos en errores trazables y recuperables."
         ],
         "en": [
-          "Developed robust RESTful APIs using .NET Core and Entity Framework, applying SOLID principles and Clean Architecture.",
-          "Implemented dynamic and scalable user interfaces with React.js, Redux, Material UI, and JointJS.",
-          "Designed and managed SQL Server and SQLite databases, optimizing performance and ensuring data integrity.",
-          "Integrated user authentication via Azure B2C and managed security with JWT tokens.",
-          "Implemented real-time communication using SignalR and managed cached data with Redis to improve latency.",
-          "Ensured code quality through unit testing (Jasmine, Jest, MS Test) and test automation (Selenium, Specflow, Gherkin).",
-          "Utilized Scrum methodology with Jira for project management and GitHub/Azure DevOps for CI/CD pipelines."
+          "Developed robust RESTful APIs with .NET Core and Entity Framework, applying SOLID principles, Clean Architecture, and Swagger documentation to ensure scalable and maintainable code.",
+          "Built dynamic and scalable user interfaces with React.js, Redux, Material UI, and JointJS, prioritizing user experience and applying UX/UI design criteria supported by Figma.",
+          "Designed and managed relational databases in SQL Server and SQLite, optimizing queries, creating stored procedures, and ensuring referential data integrity.",
+          "Integrated user authentication with Azure B2C and Azure AD using JWT tokens and OAuth flows, ensuring secure access and identity management across systems.",
+          "Implemented real-time communication with SignalR and Redis caching to improve latency and user experience in high-concurrency applications.",
+          "Ensured software quality through unit testing with Jest and MS Test, and end-to-end test automation with Selenium WebDriver and SpecFlow/Gherkin.",
+          "Managed projects using Scrum methodology in Jira, version control in GitHub, and CI/CD pipelines in Azure DevOps, receiving formal recognition for commitment and teamwork.",
+          "Identified and resolved critical HTTP 504 timeouts with 94% CPU usage in a .NET Core API, analyzing structured logs and isolating the processing bottleneck without external profiling tools.",
+          "Eliminated N+1 call patterns to data microservices by hoisting pre-fetch queries outside processing loops, reducing multiple calls per operation to a single one and dramatically improving critical endpoint performance.",
+          "Optimized Redis object serialization by removing unnecessary indented JSON formatting, cutting payload size by 40–50% and reducing processing time from several minutes to seconds for large objects.",
+          "Diagnosed and fixed an infinite loop in a data graph traversal algorithm where the traversal variable was not advancing correctly, causing sustained CPU usage with no visible progress in application logs.",
+          "Fixed multiple NullReferenceException crashes in CQRS handlers implemented with MediatR, applying null guards, null-propagation operators (?.), and defensive initialization (??=) on nested object access chains.",
+          "Resolved a race condition in a parallel processing handler by removing shared mutable class-level fields across threads, and separated error handling into scoped try/catch blocks per independent responsibility.",
+          "Debugged and fixed malformed URLs in React JavaScript endpoints generating invalid query strings, and double property access in Redux thunks returning undefined and propagating empty values downstream.",
+          "Designed and implemented upsert logic in .NET Core handlers to prevent entity duplication across two independent SQL Server databases, with automatic legacy ID migration to the correct identifier.",
+          "Developed a multi-phase transactional cleanup guide for SQL Server environments with historical duplicate records, using CTEs, ROW_NUMBER(), FK constraint management, and explicit transactions to ensure referential integrity.",
+          "Delivered full-stack features implementing the complete CQRS flow (Query → Handler → Repository → Microservice → Redis) from React components to SQL Server, using MediatR and AutoMapper.",
+          "Implemented real-time user configuration persistence from React components via REST calls to the backend, ensuring consistency between cached state and subsequent reprocessing operations.",
+          "Centralized constants and conversion methods into shared cross-layer classes in the .NET Core backend, eliminating duplication across multiple files and standardizing comparisons with StringComparison.OrdinalIgnoreCase.",
+          "Implemented the full propagation pipeline for new database columns across multiple layers in .NET Core projects, extracting user identifiers from JWT claims of the incoming HTTP request.",
+          "Fixed silent failures in React data loading flows where network exceptions were incorrectly caught and treated as empty data, protecting user experience against connectivity failures.",
+          "Added structured HTTP exception handling with warning logging in .NET Core infrastructure repositories consuming external services, converting silent failures into traceable and recoverable errors."
         ]
       }
     },
@@ -210,16 +276,26 @@
       "years": { "es": "01/07/2022 - 01/09/2022", "en": "07/01/2022 - 09/01/2022" },
       "tasks": {
         "es": [
-          "Desarrollé backend utilizando C#, LINQ y Entity Framework para la conexión a bases de datos MongoDB, siguiendo principios POO y SOLID.",
-          "Implementé frontend con React.js y Semantic UI, asegurando una experiencia de usuario fluida.",
-          "Realicé pruebas unitarias exhaustivas utilizando Jest (frontend) y NUnit (backend).",
-          "Gestioné el control de versiones y el flujo de trabajo del proyecto mediante GitLab y la herramienta de gestión Portuel."
+          "Desarrollé el backend en C# con LINQ y Entity Framework para integración con bases de datos MongoDB, aplicando principios de POO y SOLID.",
+          "Implementé el frontend con React.js y Semantic UI, construyendo componentes reutilizables y garantizando una experiencia de usuario fluida y consistente.",
+          "Diseñé y estructuré esquemas de datos en MongoDB optimizando el modelo de documentos para consultas de alto rendimiento.",
+          "Implementé servicios RESTful con manejo de errores centralizado, logging y validación de entradas en la capa de aplicación.",
+          "Realicé pruebas unitarias con Jest en el frontend y NUnit en el backend, asegurando cobertura funcional y detección temprana de regresiones.",
+          "Gestioné el control de versiones con GitLab aplicando estrategias de branching, revisión de código y flujos de integración colaborativa.",
+          "Participé en reuniones de planificación y retrospectivas bajo metodología Scrum, colaborando en la estimación de historias de usuario y priorización del backlog.",
+          "Realicé revisiones de código identificando mejoras de rendimiento, seguridad y mantenibilidad en el código del equipo.",
+          "Documenté endpoints y flujos de negocio para facilitar la integración entre equipos frontend y backend."
         ],
         "en": [
-          "Developed backend using C#, LINQ, and Entity Framework for MongoDB database connections, applying OOP and SOLID principles.",
-          "Implemented frontend with React.js and Semantic UI, ensuring a smooth user experience.",
-          "Conducted exhaustive unit testing using Jest (frontend) and NUnit (backend).",
-          "Managed version control and project workflow using GitLab and the Portuel management tool."
+          "Developed the backend in C# using LINQ and Entity Framework for MongoDB database integration, applying OOP and SOLID principles.",
+          "Implemented the frontend with React.js and Semantic UI, building reusable components and ensuring a smooth, consistent user experience.",
+          "Designed and structured MongoDB data schemas, optimizing document models for high-performance queries.",
+          "Implemented RESTful services with centralized error handling, logging, and input validation at the application layer.",
+          "Conducted unit testing with Jest on the frontend and NUnit on the backend, ensuring functional coverage and early regression detection.",
+          "Managed version control with GitLab, applying branching strategies, code reviews, and collaborative integration workflows.",
+          "Participated in Scrum planning and retrospective meetings, collaborating on user story estimation and backlog prioritization.",
+          "Conducted code reviews identifying performance, security, and maintainability improvements in the team's code.",
+          "Documented API endpoints and business flows to facilitate integration between frontend and backend teams."
         ]
       }
     },
@@ -229,18 +305,30 @@
       "years": { "es": "01/11/2021 - 01/06/2022", "en": "11/01/2021 - 06/01/2022" },
       "tasks": {
         "es": [
-          "Desarrollé APIs REST en .NET Core y ASP.NET, integrando bases de datos SQL Server y SQLite con Entity Framework.",
-          "Implementé interfaces de usuario utilizando React, Semantic UI y Material UI.",
-          "Integré autenticación JWT y configuré pipelines de CI/CD en Azure DevOps para despliegue automatizado.",
-          "Realicé automatización de pruebas (Selenium WebDriver, SpecFlow) y pruebas funcionales/de aceptación.",
-          "Utilicé Docker para la contenerización de aplicaciones, facilitando el despliegue en entornos Linux y Windows."
+          "Desarrollé APIs REST en .NET Core y ASP.NET integrando bases de datos SQL Server y SQLite con Entity Framework, aplicando Clean Architecture y principios SOLID.",
+          "Implementé el patrón Repository y separación por capas (presentación, aplicación, dominio, infraestructura) para garantizar código mantenible y escalable.",
+          "Implementé interfaces de usuario con React, Semantic UI y Material UI, asegurando componentes reutilizables, accesibles y alineados con criterios UX.",
+          "Integré autenticación JWT y configuré pipelines de CI/CD en Azure DevOps para automatizar el despliegue continuo en entornos Linux y Windows.",
+          "Configuré y administré bases de datos SQL Server, diseñando migraciones de esquema con Entity Framework y optimizando consultas de alto volumen.",
+          "Desarrollé y ejecuté pruebas de automatización con Selenium WebDriver y SpecFlow/Gherkin para validar flujos críticos del sistema.",
+          "Desarrollé pruebas de aceptación y funcionales end-to-end, coordinando con el equipo QA para la gestión y seguimiento de defectos.",
+          "Integré servicios externos mediante HTTP clients con políticas de retry y circuit breaker para garantizar resiliencia del sistema.",
+          "Utilicé Docker para la contenerización de servicios, garantizando portabilidad y consistencia entre entornos de desarrollo y producción.",
+          "Participé en code reviews aportando retroalimentación técnica orientada a seguridad, rendimiento y adherencia a patrones de diseño.",
+          "Colaboré en la definición de criterios de aceptación de historias de usuario y documentación de APIs con Swagger dentro de un equipo Scrum."
         ],
         "en": [
-          "Developed REST APIs in .NET Core and ASP.NET, integrating SQL Server and SQLite databases using Entity Framework.",
-          "Implemented user interfaces using React, Semantic UI, and Material UI.",
-          "Integrated JWT authentication and configured CI/CD pipelines in Azure DevOps for automated deployment.",
-          "Conducted test automation (Selenium WebDriver, SpecFlow) and functional/acceptance testing.",
-          "Utilized Docker for application containerization, facilitating deployment in both Linux and Windows environments."
+          "Developed REST APIs in .NET Core and ASP.NET integrating SQL Server and SQLite with Entity Framework, applying Clean Architecture and SOLID principles.",
+          "Implemented the Repository pattern and layered separation (presentation, application, domain, infrastructure) for maintainable and scalable code.",
+          "Implemented user interfaces with React, Semantic UI, and Material UI, ensuring reusable, accessible components aligned with UX design criteria.",
+          "Integrated JWT authentication and configured CI/CD pipelines in Azure DevOps to automate continuous deployment in Linux and Windows environments.",
+          "Configured and managed SQL Server databases, designing schema migrations with Entity Framework and optimizing high-volume queries.",
+          "Developed and executed automation tests with Selenium WebDriver and SpecFlow/Gherkin to validate critical system workflows.",
+          "Developed acceptance and functional end-to-end tests, coordinating with the QA team for defect management and tracking.",
+          "Integrated external services via HTTP clients configured with retry and circuit breaker policies to ensure system resilience.",
+          "Used Docker for service containerization, ensuring portability and environment consistency across development and production.",
+          "Participated in code reviews providing technical feedback focused on security, performance, and adherence to design patterns.",
+          "Collaborated in defining user story acceptance criteria and documenting APIs with Swagger within a Scrum team."
         ]
       }
     },
@@ -253,16 +341,26 @@
       "years": { "es": "01/01/2021 - 01/04/2021", "en": "01/01/2021 - 04/01/2021" },
       "tasks": {
         "es": [
-          "Implementé lógica multijugador y servidores de conexión utilizando C# y la plataforma PlayFab.",
-          "Desarrollé la gestión de estadísticas, rankings y monetización (pagos online) dentro del juego.",
-          "Colaboré en el desarrollo frontend con Unity 3D para integrar la lógica de backend con la interfaz gráfica.",
-          "Implementé mecánicas de juego avanzadas y menús de opciones, asegurando la usabilidad del sistema."
+          "Implementé la lógica de servidor multijugador y gestión de conexiones en tiempo real con C# y PlayFab, garantizando estabilidad y baja latencia en sesiones concurrentes.",
+          "Desarrollé módulos de estadísticas de jugadores y sistemas de rankings con tablas de clasificación en tiempo real persistidas en la nube.",
+          "Diseñé e integré flujos de monetización con pagos en línea dentro de la aplicación, manejando transacciones seguras y gestión de inventario virtual.",
+          "Implementé sincronización de estado entre múltiples clientes mediante eventos en tiempo real, gestionando conflictos de estado y flujos de reconexión.",
+          "Diseñé la arquitectura de datos en la nube con PlayFab, incluyendo almacenamiento de progreso, logros y configuración persistente por usuario.",
+          "Colaboré en el desarrollo frontend con Unity 3D, integrando lógica de backend con la interfaz para garantizar coherencia entre experiencia visual y datos del servidor.",
+          "Diseñé e implementé mecánicas avanzadas y menús de configuración priorizando usabilidad y rendimiento del sistema.",
+          "Optimicé el rendimiento del servidor para soportar múltiples sesiones simultáneas, reduciendo la latencia en operaciones críticas.",
+          "Colaboré con el equipo de arte y diseño para integrar assets y animaciones con la lógica de aplicación, asegurando coherencia entre experiencia visual y comportamiento del sistema."
         ],
         "en": [
-          "Implemented multiplayer logic and connection servers using C# and the PlayFab platform.",
-          "Developed statistics management, ranking systems, and monetization features (online payments) within the game.",
-          "Collaborated on frontend development with Unity 3D to integrate backend logic with the graphical interface.",
-          "Implemented advanced game mechanics and options menus, ensuring system usability."
+          "Implemented multiplayer server logic and real-time connection management with C# and PlayFab, ensuring stability and low latency across concurrent sessions.",
+          "Developed player statistics modules and ranking systems with real-time leaderboards persisted in the cloud.",
+          "Designed and integrated monetization flows with in-app online payments, handling secure transactions and virtual inventory management.",
+          "Implemented state synchronization across multiple clients via real-time events, managing state conflicts and reconnection flows.",
+          "Designed the cloud data architecture with PlayFab, including progress storage, achievements, and persistent per-user configuration.",
+          "Collaborated on frontend development with Unity 3D, integrating backend logic with the interface to ensure consistency between visual experience and server data.",
+          "Designed and implemented advanced mechanics and settings menus, prioritizing system usability and performance.",
+          "Optimized server performance to support multiple simultaneous sessions, reducing latency in critical operations.",
+          "Collaborated with the art and design team to integrate assets and animations with application logic, ensuring consistency between visual experience and system behavior."
         ]
       }
     },
@@ -275,14 +373,22 @@
       "years": { "es": "01/04/2020 - 01/09/2020", "en": "04/01/2020 - 09/01/2020" },
       "tasks": {
         "es": [
-          "Administré y mantuve la base de datos central utilizando MySQL y MariaDB.",
-          "Optimicé los procesos de registro documental y gestión de inventarios de libros.",
-          "Implementé validaciones y flujos de trabajo para la creación y gestión de nuevos registros históricos."
+          "Administré y mantuve la base de datos central institucional en MySQL y MariaDB, garantizando disponibilidad, integridad y seguridad de la información.",
+          "Optimicé el rendimiento de consultas complejas mediante creación de índices, análisis de planes de ejecución y refactorización de procedimientos almacenados.",
+          "Implementé procedimientos almacenados, funciones y triggers para automatizar validaciones y reglas de negocio a nivel de base de datos.",
+          "Desarrollé flujos de trabajo digitales para registro y gestión de documentos institucionales, reduciendo errores manuales y mejorando la trazabilidad.",
+          "Diseñé e implementé estrategias de backup y recuperación de datos para proteger la información ante fallos del sistema.",
+          "Generé reportes periódicos a partir de consultas SQL avanzadas para apoyar la toma de decisiones de la dirección institucional.",
+          "Capacité al personal administrativo en el uso correcto del sistema de gestión de base de datos, reduciendo incidencias por errores de operación."
         ],
         "en": [
-          "Administered and maintained the central database using MySQL and MariaDB.",
-          "Optimized document registration workflows and book inventory management.",
-          "Implemented validations and workflows for the creation and management of new historical records."
+          "Administered and maintained the central institutional database in MySQL and MariaDB, ensuring availability, integrity, and security of records.",
+          "Optimized complex query performance through index creation, execution plan analysis, and stored procedure refactoring.",
+          "Implemented stored procedures, functions, and triggers to automate validations and enforce business rules at the database level.",
+          "Developed digital workflows for institutional document registration and record management, reducing manual errors and improving data traceability.",
+          "Designed and implemented backup and data recovery strategies to protect information against system failures.",
+          "Generated periodic reports from advanced SQL queries to support institutional management decision-making.",
+          "Trained administrative staff in the correct use of the database management system, reducing operation-related incidents."
         ]
       }
     },
@@ -292,14 +398,24 @@
       "years": { "es": "01/03/2020 - 01/05/2020", "en": "03/01/2020 - 05/01/2020" },
       "tasks": {
         "es": [
-          "Desarrollé el backend en .NET con conexión a bases de datos MariaDB, creando procedimientos, funciones y vistas para consultas avanzadas.",
-          "Implementé el frontend con HTML, TypeScript, CSS y jQuery para construir formularios dinámicos en Angular.",
-          "Participé activamente en la definición y creación de la estructura inicial completa de la base de datos del proyecto."
+          "Desarrollé el backend en .NET con conexión a bases de datos MariaDB, implementando procedimientos almacenados, funciones y vistas para consultas avanzadas y reportes institucionales.",
+          "Implementé la capa de acceso a datos con patrón Repository en .NET, separando la lógica de negocio de las consultas SQL para mayor mantenibilidad.",
+          "Construí el frontend con HTML, TypeScript, CSS y jQuery para formularios dinámicos en Angular, asegurando una interfaz funcional y responsiva.",
+          "Desarrollé componentes Angular reutilizables con TypeScript para formularios reactivos con validación en tiempo real y retroalimentación visual al usuario.",
+          "Participé en el análisis, diseño y creación de la estructura completa de la base de datos, definiendo entidades, relaciones y restricciones de integridad.",
+          "Diseñé e implementé vistas SQL y reportes dinámicos para la generación de documentación institucional con datos en tiempo real.",
+          "Colaboré en el levantamiento de requerimientos con usuarios finales, traduciendo necesidades funcionales en especificaciones técnicas y diagramas de entidades.",
+          "Realicé pruebas funcionales y de integración para validar la correcta interacción entre el frontend Angular y los servicios backend .NET."
         ],
         "en": [
-          "Developed the backend in .NET with MariaDB database connectivity, creating procedures, functions, and views for advanced queries.",
-          "Implemented the frontend using HTML, TypeScript, CSS, and jQuery to build dynamic forms within Angular.",
-          "Actively participated in defining and creating the complete initial database structure for the project."
+          "Developed the backend in .NET with MariaDB connectivity, implementing stored procedures, functions, and views for advanced queries and institutional reports.",
+          "Implemented the data access layer with Repository pattern in .NET, separating business logic from SQL queries for improved maintainability.",
+          "Built the frontend using HTML, TypeScript, CSS, and jQuery for dynamic reactive forms in Angular, ensuring a functional and responsive interface.",
+          "Developed reusable Angular components with TypeScript for reactive forms with real-time validation and visual user feedback.",
+          "Participated in the analysis, design, and creation of the complete database structure, defining entities, relationships, and integrity constraints.",
+          "Designed and implemented SQL views and dynamic reports for generating institutional documentation with real-time data.",
+          "Collaborated in requirements gathering with end users, translating functional needs into technical specifications and entity diagrams.",
+          "Conducted functional and integration tests to validate correct interaction between the Angular frontend and .NET backend services."
         ]
       }
     }
@@ -314,32 +430,17 @@
         "es": "Centro de Enseñanza e Innovación Tecnológica (UMSS)",
         "en": "Center of Teaching and Technological Innovation (UMSS)"
       },
-      "location": {
-        "es": "Cochabamba, Bolivia",
-        "en": "Cochabamba, Bolivia"
-      },
-      "years": {
-        "es": "28/02/2016 - 25/03/2016",
-        "en": "02/28/2016 - 03/25/2016"
-      }
+      "location": { "es": "Cochabamba, Bolivia", "en": "Cochabamba, Bolivia" },
+      "years": { "es": "28/02/2016 - 25/03/2016", "en": "02/28/2016 - 03/25/2016" }
     },
     {
-      "degree": {
-        "es": "Ingeniería de Sistemas",
-        "en": "Systems Engineering"
-      },
+      "degree": { "es": "Ingeniería de Sistemas", "en": "Systems Engineering" },
       "institution": {
         "es": "Escuela Militar de Ingeniería (EMI)",
         "en": "Military School of Engineering (EMI)"
       },
-      "location": {
-        "es": "Cochabamba, Bolivia",
-        "en": "Cochabamba, Bolivia"
-      },
-      "years": {
-        "es": "01/02/2015 - 07/22/2020",
-        "en": "02/01/2015 - 22/07/2020"
-      }
+      "location": { "es": "Cochabamba, Bolivia", "en": "Cochabamba, Bolivia" },
+      "years": { "es": "01/02/2015 - 07/22/2020", "en": "02/01/2015 - 22/07/2020" }
     },
     {
       "degree": {
@@ -350,14 +451,8 @@
         "es": "Universidad Adventista de Bolivia (UAB)",
         "en": "Adventist University of Bolivia (UAB)"
       },
-      "location": {
-        "es": "Cochabamba, Bolivia",
-        "en": "Cochabamba, Bolivia"
-      },
-      "years": {
-        "es": "01/01/2023 - 16/11/2023",
-        "en": "01/01/2023 - 11/16/2023"
-      }
+      "location": { "es": "Cochabamba, Bolivia", "en": "Cochabamba, Bolivia" },
+      "years": { "es": "01/01/2023 - 16/11/2023", "en": "01/01/2023 - 11/16/2023" }
     }
   ],
   "achievements": [
@@ -366,32 +461,23 @@
         "es": "Reconocimiento por el compromiso, dedicacion, esfuerzo constante y trabajo en equipo",
         "en": "Recognition for Commitment, Dedication, Constant Effort, and Teamwork"
       },
-      "company": {
-        "es": "Digital Innovations",
-        "en": "Digital Innovations"
-      },
+      "company": { "es": "Digital Innovations", "en": "Digital Innovations" },
       "year": { "en": "05/09/2026", "es": "09/05/2026" }
     },
-     {
+    {
       "title": {
         "es": "Reconocimiento por la trayectoria y compromiso a lo largo de la permanencia en la empresa",
         "en": "Recognition for Career and Commitment Throughout the Tenure at the Company"
       },
-      "company": {
-        "es": "Digital Innovations",
-        "en": "Digital Innovations"
-      },
+      "company": { "es": "Digital Innovations", "en": "Digital Innovations" },
       "year": { "en": "05/09/2026", "es": "09/05/2026" }
     },
-     {
+    {
       "title": {
         "es": "Coach en Campeonato de Programación",
         "en": "Programming Championship Coach"
       },
-      "company": {
-        "es": "Cocha Somos Innovación",
-        "en": "Cocha Somos Innovación"
-      },
+      "company": { "es": "Cocha Somos Innovación", "en": "Cocha Somos Innovación" },
       "year": { "en": "07/27/2023", "es": "27/07/2023" }
     },
     {
@@ -399,10 +485,7 @@
         "es": "Coach en Campeonato de Programación",
         "en": "Programming Championship Coach"
       },
-      "company": {
-        "es": "Cocha Somos Innovación",
-        "en": "Cocha Somos Innovación"
-      },
+      "company": { "es": "Cocha Somos Innovación", "en": "Cocha Somos Innovación" },
       "year": { "en": "07/27/2023", "es": "27/07/2023" }
     },
     {
@@ -410,10 +493,7 @@
         "es": "Reconocimiento por colaboración en Exposición Histórica Gigantes del Boquerón",
         "en": "Recognition for Collaboration in the Historical Exhibition 'Gigantes del Boquerón'"
       },
-      "company": {
-        "es": "ABHM",
-        "en": "ABHM"
-      },
+      "company": { "es": "ABHM", "en": "ABHM" },
       "year": { "es": "26/10/2020", "en": "10/26/2020" }
     },
     {
@@ -469,12 +549,12 @@
     {
       "title": { "es": "Beca por Excelencia Académica", "en": "Academic Excellence Scholarship" },
       "company": { "es": "EMI", "en": "EMI" },
-      "year": { "es": "01/02/2017 -  01/12/2017", "en": "02/01/2017 - 12/01/2017" }
+      "year": { "es": "01/02/2017 - 01/12/2017", "en": "02/01/2017 - 12/01/2017" }
     },
     {
       "title": { "es": "Beca por Excelencia Académica", "en": "Academic Excellence Scholarship" },
       "company": { "es": "EMI", "en": "EMI" },
-      "year": { "es": "01/02/2016 -  01/12/2016", "en": "02/01/2016 - 12/01/2016" }
+      "year": { "es": "01/02/2016 - 01/12/2016", "en": "02/01/2016 - 12/01/2016" }
     }
   ],
   "certifications": [
@@ -729,22 +809,16 @@
         "es": "Taller intensivo de Power BI",
         "en": "Intensive Power BI Workshop"
       },
-      "issuer": {
-        "es": "Educa Cebit",
-        "en": "Educa Cebit"
-      },
+      "issuer": { "es": "Educa Cebit", "en": "Educa Cebit" },
       "year": { "es": "09/02/2026", "en": "02/09/2026" },
       "hours": { "es": "30 horas", "en": "30 hours" }
     },
-     {
+    {
       "name": {
         "es": "Taller intensivo IA para la direccion estrategica",
         "en": "Intensive AI Workshop for Strategic Management"
       },
-      "issuer": {
-        "es": "Educa Cebit",
-        "en": "Educa Cebit"
-      },
+      "issuer": { "es": "Educa Cebit", "en": "Educa Cebit" },
       "year": { "es": "09/02/2026", "en": "02/09/2026" },
       "hours": { "es": "30 horas", "en": "30 hours" }
     }
