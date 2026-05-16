@@ -109,20 +109,66 @@
         "en": "University Lecturer of Systems Engineering"
       },
       "company": {
+        "es": "Universidad Tecnologica Privada Cosmos (UNITEPC)",
+        "en": "Private Technological University Cosmos (UNITEPC)"
+      },
+      "years": { "es": "09/02/2026 - Actualmente", "en": "09/02/2026 - Currently" },
+      "tasks": {
+        "es": [
+          "Impartí cursos de Algebra lineal, Algebra Geometrica y Analitica II, Fisica I para las carreras de Sistemas, Electronica y Biomedica.",
+          "Enseñe conceptos fundamentales de álgebra, geometría y física, aplicando metodologías activas para fomentar la participación y comprensión de los estudiantes.",
+          "Diseñé y evalué ejercicios prácticos y proyectos que integran teoría y aplicación, utilizando herramientas como GeoGebra para visualización matemática y simulaciones físicas."
+        ],
+        "en": [
+          "Taught courses in Linear Algebra, Geometric and Analytic Algebra II, and Physics I for Systems, Electronics, and Biomedical Engineering programs.",
+          "Taught fundamental concepts of algebra, geometry, and physics, applying active methodologies to encourage student participation and understanding.",
+          "Designed and evaluated practical exercises and projects that integrate theory and application, using tools like GeoGebra for mathematical visualization and physical simulations."
+        ]
+      }
+    },
+    {
+      "role": {
+        "es": "Docente Universitaria de Ingeniería de Sistemas",
+        "en": "University Lecturer of Systems Engineering"
+      },
+      "company": {
+        "es": "Tecnologico Boliviano Aleman (TECBA)",
+        "en": "Bolivian German Technological Institute (TECBA)"
+      },
+      "years": { "es": "09/02/2026 - Actualmente", "en": "09/02/2026 - Currently" },
+      "tasks": {
+        "es": [
+          "Impartí cursos de Taller de Sistemas Operativos y Redes de computadoras I",
+          "Enseñe ensamblado de redes y protocolos de comunicación, utilizando herramientas como Wireshark para análisis de tráfico.",
+          "Gestione el uso de diversos Sistemas Operativos (Linux, Windows) en entornos de laboratorio para prácticas de redes y administración de sistemas."
+        ],
+        "en": [
+          "Taught courses in Operating Systems Workshop and Computer Networks I.",
+          "Taught network assembly and communication protocols, using tools like Wireshark for traffic analysis.",
+          "Managed the use of various Operating Systems (Linux, Windows) in laboratory environments for network and system administration practices."
+        ]
+      }
+    },
+    {
+      "role": {
+        "es": "Docente Universitaria de Ingeniería de Sistemas",
+        "en": "University Lecturer of Systems Engineering"
+      },
+      "company": {
         "es": "Universidad Adventista de Bolivia (UAB)",
         "en": "Adventist University of Bolivia (UAB)"
       },
       "years": { "es": "01/02/2023 - Actualmente", "en": "02/01/2023 - Currently" },
       "tasks": {
         "es": [
-          "Impartí cursos de Análisis de Algoritmos, Calidad de Software, Diseño de Compiladores e Ingeniería de Software.",
+          "Impartí cursos de Análisis de Algoritmos, Calidad de Software, Diseño de Compiladores, Ingeniería de Software y Taller de Base de Datos.",
           "Entrené equipos para competencias de programación ICPC, enfocándome en optimización de algoritmos y tiempos de compilación.",
           "Evalué y asesoré proyectos de grado (pregrado y postgrado), utilizando metodologías ágiles y control de versiones con GitHub.",
           "Diseñé estrategias de enseñanza basadas en competencias, utilizando herramientas como Trello para gestión de proyectos de estudiantes.",
           "Supervisé pruebas unitarias, de integración y automatización (Selenium) en proyectos académicos, garantizando la calidad del software."
         ],
         "en": [
-          "Taught courses in Algorithm Analysis, Software Quality, Compiler Design, and Software Engineering.",
+          "Taught courses in Algorithm Analysis, Software Quality, Compiler Design, Software Engineering, and Database Workshop.",
           "Trained teams for ICPC programming competitions, focusing on algorithm optimization and compilation times.",
           "Evaluated and supervised undergraduate and graduate thesis projects, applying agile methodologies and GitHub for version control.",
           "Designed competency-based teaching strategies, using tools like Trello for student project management.",
@@ -261,6 +307,24 @@
   "education": [
     {
       "degree": {
+        "es": "Tecnico en Hardware y Software en Telefonía Móvil",
+        "en": "Technician in Mobile Phone Hardware and Software"
+      },
+      "institution": {
+        "es": "Centro de Enseñanza e Innovación Tecnológica (UMSS)",
+        "en": "Center of Teaching and Technological Innovation (UMSS)"
+      },
+      "location": {
+        "es": "Cochabamba, Bolivia",
+        "en": "Cochabamba, Bolivia"
+      },
+      "years": {
+        "es": "28/02/2016 - 25/03/2016",
+        "en": "02/28/2016 - 03/25/2016"
+      }
+    },
+    {
+      "degree": {
         "es": "Ingeniería de Sistemas",
         "en": "Systems Engineering"
       },
@@ -297,6 +361,39 @@
     }
   ],
   "achievements": [
+    {
+      "title": {
+        "es": "Reconocimiento por el compromiso, dedicacion, esfuerzo constante y trabajo en equipo",
+        "en": "Recognition for Commitment, Dedication, Constant Effort, and Teamwork"
+      },
+      "company": {
+        "es": "Digital Innovations",
+        "en": "Digital Innovations"
+      },
+      "year": { "en": "05/09/2026", "es": "09/05/2026" }
+    },
+     {
+      "title": {
+        "es": "Reconocimiento por la trayectoria y compromiso a lo largo de la permanencia en la empresa",
+        "en": "Recognition for Career and Commitment Throughout the Tenure at the Company"
+      },
+      "company": {
+        "es": "Digital Innovations",
+        "en": "Digital Innovations"
+      },
+      "year": { "en": "05/09/2026", "es": "09/05/2026" }
+    },
+     {
+      "title": {
+        "es": "Coach en Campeonato de Programación",
+        "en": "Programming Championship Coach"
+      },
+      "company": {
+        "es": "Cocha Somos Innovación",
+        "en": "Cocha Somos Innovación"
+      },
+      "year": { "en": "07/27/2023", "es": "27/07/2023" }
+    },
     {
       "title": {
         "es": "Coach en Campeonato de Programación",
@@ -469,18 +566,6 @@
       "hours": { "es": "", "en": "" }
     },
     {
-      "name": {
-        "es": "Hardware y software en telefonía móvil",
-        "en": "Mobile Phone Hardware and Software"
-      },
-      "issuer": {
-        "es": "Centro de Enseñanza e Innovación Tecnológica (UMSS)",
-        "en": "Center of Teaching and Technological Innovation (UMSS)"
-      },
-      "year": { "es": "25/03/2016", "en": "03/25/2016" },
-      "hours": { "es": "40 horas", "en": "40 hours" }
-    },
-    {
       "name": { "es": "Expositora en Feria de Robótica", "en": "Speaker at Robotics Fair" },
       "issuer": { "es": "INFocal", "en": "INFocal" },
       "year": { "es": "29/10/2016", "en": "10/29/2016" },
@@ -638,6 +723,30 @@
       },
       "year": { "es": "27/10/2025", "en": "10/27/2025" },
       "hours": { "es": "", "en": "" }
+    },
+    {
+      "name": {
+        "es": "Taller intensivo de Power BI",
+        "en": "Intensive Power BI Workshop"
+      },
+      "issuer": {
+        "es": "Educa Cebit",
+        "en": "Educa Cebit"
+      },
+      "year": { "es": "09/02/2026", "en": "02/09/2026" },
+      "hours": { "es": "30 horas", "en": "30 hours" }
+    },
+     {
+      "name": {
+        "es": "Taller intensivo IA para la direccion estrategica",
+        "en": "Intensive AI Workshop for Strategic Management"
+      },
+      "issuer": {
+        "es": "Educa Cebit",
+        "en": "Educa Cebit"
+      },
+      "year": { "es": "09/02/2026", "en": "02/09/2026" },
+      "hours": { "es": "30 horas", "en": "30 hours" }
     }
   ]
 }
