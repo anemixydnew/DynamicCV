@@ -336,27 +336,54 @@
 }
 
 @media print {
-  body > *:not(.printable-area) {
+  .header-fixed,
+  .theme-modal {
     display: none !important;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: white;
   }
 
   .printable-area {
     display: block !important;
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
     -webkit-print-color-adjust: exact;
-    color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .cv-container {
+    width: 100% !important;
+    border: none !important;
+    background: linear-gradient(to right, var(--color-primary) 40%, white 40%) !important;
+  }
+
+  .cv-left {
+    background: transparent !important;
+  }
+
+  .section-title-right,
+  .section-title {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .certification-row,
+  .education-row,
+  .skill-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
 
   .circular-progress {
     -webkit-print-color-adjust: exact;
-    color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   @page {
     margin: 0;
+    size: A4 portrait;
   }
 }
 .contact-list-container {
