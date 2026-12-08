@@ -1,6 +1,9 @@
 {
   "name": "Ximena Wendy Calizaya Perez",
-  "title": { "es": "Ing. Sistemas / QA Automation", "en": "Systems Engineer / QA Automation" },
+  "title": {
+    "es": "Ing. de Sistemas / Full Stack & QA Automation / Docente Universitaria",
+    "en": "Systems Engineer / Full Stack & QA Automation / University Lecturer"
+  },
   "phone": "+591 63973977",
   "city": {
     "es": "Cochabamba, Bolivia - Disponible para trabajo remoto",
@@ -10,8 +13,8 @@
   "github": "https://github.com/anemixydnew",
   "linkedin": "https://www.linkedin.com/in/ximena-wendy-calizaya-perez-008291172/",
   "description": {
-    "es": "Ingeniera Fullstack y QA Automation con más de cinco años de experiencia construyendo y probando aplicaciones web escalables utilizando .NET Core, React y frameworks modernos de pruebas. Experta en arquitectura limpia, principios SOLID y automatización CI/CD, con pasión por crear software eficiente y centrado en el usuario.\nComo docente universitaria en Diseño de Compiladores, Calidad de Software e Ingeniería de Software, combino profundidad técnica con claridad pedagógica, fomentando el trabajo en equipo y la mejora continua. Reconocida por mi mentalidad proactiva, liderazgo e interés en el desarrollo y automatización asistidos por IA.",
-    "en": "Fullstack & QA Automation Engineer with over five years of experience building and testing scalable web applications using .NET Core, React, and modern testing frameworks. Skilled in clean architecture, SOLID principles, and CI/CD automation, with a passion for crafting efficient, user-focused software.\nAs a university lecturer in Compiler Design, Software Quality, and Software Engineering, I combine technical depth with teaching clarity, fostering teamwork and continuous improvement. Known for my proactive mindset, leadership, and interest in AI-assisted development and automation."
+    "es": "Ingeniera de Sistemas (Escuela Militar de Ingeniería) con Diplomado en Educación Superior basado en Competencias y más de seis años de experiencia como desarrolladora Full Stack y QA Automation, construyendo y probando aplicaciones web escalables con .NET Core, React, SQL Server y frameworks modernos de pruebas (MS Test, Jest, Selenium, SpecFlow), bajo arquitectura limpia, principios SOLID, CQRS y CI/CD.\nDocente universitaria desde 2023 en UNIFRANZ, la Universidad Adventista de Bolivia (carrera y Programa Complementario), UNITEPC y TECBA, en Programación Fundamental, Calidad de Software, Ingeniería de Software, Análisis de Algoritmos, Diseño de Compiladores, Taller de Programación, Taller de Base de Datos, Sistemas Operativos, Redes de Computadoras, Álgebra Lineal y Física I. Evaluada como docente «Destacada» (91/100) en Calidad de Software, tutora, revisora y tribunal examinador de más de 20 proyectos de grado, y expositora en jornadas y webinars sobre IA aplicada al software. Llevo casos reales de la industria al aula mediante metodologías activas, aprendizaje basado en proyectos y evaluación por competencias.",
+    "en": "Systems Engineer (Military School of Engineering) with a Diploma in Competency-Based Higher Education and over six years of experience as a Full Stack and QA Automation developer, building and testing scalable web applications with .NET Core, React, SQL Server and modern testing frameworks (MS Test, Jest, Selenium, SpecFlow), following clean architecture, SOLID principles, CQRS and CI/CD.\nUniversity lecturer since 2023 at UNIFRANZ, the Adventist University of Bolivia (degree program and Complementary Program), UNITEPC and TECBA, teaching Programming Fundamentals, Software Quality, Software Engineering, Algorithm Analysis, Compiler Design, Programming Workshop, Database Workshop, Operating Systems, Computer Networks, Linear Algebra and Physics I. Rated an «Outstanding» lecturer (91/100) in Software Quality, advisor, reviewer and examining board member for more than 20 undergraduate thesis projects, and speaker at academic events and webinars on AI applied to software. I bring real industry cases into the classroom through active learning, project-based learning and competency-based assessment."
   },
   "languages": [
     { "language": { "es": "Español", "en": "Spanish" }, "level": 5 },
@@ -23,6 +26,9 @@
     { "name": "Postman", "level": 80 },
     { "name": "Selenium IDE", "level": 80 },
     { "name": "Selenium WebDriver", "level": 80 },
+    { "name": "Katalon Studio", "level": 60 },
+    { "name": "TestLink", "level": 70 },
+    { "name": "ISTQB (fundamentos de pruebas)", "level": 70 },
     { "name": "Jasmine", "level": 40 },
     { "name": "Jest", "level": 60 },
     { "name": "NUnit", "level": 70 },
@@ -31,7 +37,7 @@
     { "name": "SpecFlow / Gherkin", "level": 70 },
     { "name": "MongoDB", "level": 30 },
     { "name": "SQLite", "level": 80 },
-    { "name": "MariaDB", "level": 80 },
+    { "name": "MariaDB", "level": 85 },
     { "name": "SQL Server", "level": 85 },
     { "name": "MySQL", "level": 85 },
     { "name": "PostgreSQL", "level": 90 },
@@ -45,6 +51,7 @@
     { "name": "PlayFab", "level": 65 },
     { "name": ".NET", "level": 80 },
     { "name": ".NET Core", "level": 80 },
+    { "name": "Windows Forms", "level": 75 },
     { "name": "Redis", "level": 80 },
     { "name": "Redux", "level": 80 },
     { "name": "SignalR", "level": 80 },
@@ -56,7 +63,6 @@
     { "name": "SourceTree", "level": 80 },
     { "name": "GitLab", "level": 85 },
     { "name": "Git / GitHub", "level": 90 },
-    { "name": "TestLink", "level": 10 },
     { "name": "Azure B2C", "level": 30 },
     { "name": "Azure AD", "level": 70 },
     { "name": "Scrum", "level": 85 },
@@ -65,11 +71,17 @@
     { "name": "Integration test", "level": 50 },
     { "name": "API testing", "level": 70 },
     { "name": "Unit test", "level": 90 },
-    { "name": "Docker", "level": 10 },
+    { "name": "Docker", "level": 45 },
+    { "name": "VirtualBox / VMware (Virtualización)", "level": 70 },
+    { "name": "Bash / Shell scripting", "level": 60 },
+    { "name": "CMD / Batch scripting", "level": 65 },
     { "name": "Arduino", "level": 40 },
-    { "name": "Linux", "level": 50 },
+    { "name": "Linux (Ubuntu / Fedora)", "level": 60 },
+    { "name": "Windows Server", "level": 60 },
     { "name": "Wireshark", "level": 60 },
-    { "name": "Packet Tracer", "level": 65 },
+    { "name": "Packet Tracer", "level": 75 },
+    { "name": "Subnetting / TCP-IP", "level": 80 },
+    { "name": "Cableado estructurado", "level": 65 },
     { "name": "GeoGebra", "level": 60 },
     { "name": "PyCharm", "level": 30 },
     { "name": "NetBeans", "level": 40 },
@@ -81,6 +93,10 @@
     { "name": "Teams", "level": 90 },
     { "name": "Zoom", "level": 90 },
     { "name": "Meet", "level": 90 },
+    { "name": "Google Classroom", "level": 90 },
+    { "name": "Moodle", "level": 75 },
+    { "name": "Google Forms", "level": 85 },
+    { "name": "draw.io", "level": 80 },
     { "name": "Confluence", "level": 90 },
     { "name": "Swagger", "level": 90 },
     { "name": "Curl", "level": 90 },
@@ -94,7 +110,7 @@
     { "name": "ASP.NET", "level": 90 },
     { "name": "ASP.NET Core", "level": 90 },
     { "name": "Yii", "level": 70 },
-    { "name": "C", "level": 30 },
+    { "name": "C", "level": 50 },
     { "name": "C++", "level": 80 },
     { "name": "TypeScript", "level": 60 },
     { "name": "JavaScript", "level": 60 },
@@ -110,115 +126,260 @@
     { "name": "API Key", "level": 70 },
     { "name": "Apache", "level": 30 },
     { "name": "IIS", "level": 70 },
-    { "name": "Power BI", "level": 30 },
-    { "name": "Azure DevOps", "level": 50 },
+    { "name": "Power BI", "level": 40 },
+    { "name": "Azure DevOps", "level": 70 },
+    { "name": "Azure Functions", "level": 65 },
+    { "name": "Azure Service Bus", "level": 60 },
+    { "name": "Azure Storage (Queues / Blob / Tables)", "level": 70 },
+    { "name": "Azure Event Grid", "level": 50 },
+    { "name": "Application Insights / KQL", "level": 75 },
+    { "name": "Azure Monitor", "level": 60 },
+    { "name": "Grafana", "level": 65 },
+    { "name": "Bicep (IaC)", "level": 45 },
+    { "name": "OpenTelemetry", "level": 50 },
+    { "name": "Playwright", "level": 65 },
+    { "name": "ASP.NET WebForms", "level": 75 },
+    { "name": "Concurrencia / TPL (SemaphoreSlim, TaskScheduler)", "level": 75 },
+    { "name": "OpenText Exstream", "level": 45 },
     { "name": "Figma", "level": 75 }
   ],
   "experience": [
     {
       "role": {
-        "es": "Docente Universitaria de Ingeniería de Sistemas",
-        "en": "University Lecturer of Systems Engineering"
+        "es": "Docente Universitaria – Ingeniería de Sistemas e Innovación Digital",
+        "en": "University Lecturer – Systems Engineering and Digital Innovation"
       },
       "company": {
-        "es": "Universidad Tecnologica Privada Cosmos (UNITEPC)",
-        "en": "Private Technological University Cosmos (UNITEPC)"
+        "es": "Universidad Privada Franz Tamayo (UNIFRANZ)",
+        "en": "Franz Tamayo Private University (UNIFRANZ)"
       },
-      "years": { "es": "09/02/2026 - Actualmente", "en": "09/02/2026 - Currently" },
+      "years": { "es": "03/08/2026 - Actualmente", "en": "08/03/2026 - Currently" },
       "tasks": {
         "es": [
-          "Impartí cursos de Álgebra Lineal, Álgebra Geométrica y Analítica II y Física I para carreras de Sistemas, Electrónica e Ingeniería Biomédica.",
-          "Integré herramientas de visualización matemática (GeoGebra) en el aula para facilitar la comprensión de conceptos abstractos como transformaciones lineales y geometría analítica.",
-          "Diseñé materiales didácticos y evaluaciones alineadas a competencias específicas de cada carrera de ingeniería.",
-          "Apliqué metodologías activas de enseñanza basadas en competencias para fomentar la participación, el razonamiento lógico y la resolución de problemas.",
-          "Desarrollé ejercicios prácticos y proyectos integradores que conectan la teoría matemática con aplicaciones reales en sistemas y electrónica.",
-          "Realicé seguimiento individualizado del desempeño estudiantil, implementando estrategias de refuerzo para mejorar los indicadores de aprobación.",
-          "Coordiné con el área académica para actualizar contenidos curriculares acorde a las tendencias tecnológicas y necesidades del mercado laboral."
+          "Impartí Programación Fundamental (PFU-111, Paralelo C) a 55 estudiantes de primer semestre de Ingeniería de Sistemas e Innovación Digital, en modalidad blended (100 horas), utilizando C++ y C#.",
+          "Desarrollé los contenidos de algoritmia y programación: pseudocódigo, diagramas de flujo, jerarquía de operadores, estructuras de control, bucles, funciones, arreglos y vectores, introducción a la POO, manejo de excepciones y principios de código seguro.",
+          "Elaboré guías de ejercicios con solucionario (diagramas de flujo y pseudocódigo, jerarquía algebraica, bucles y funciones en C++, arreglos y vectores) y exámenes con su respectiva solución para el trabajo autónomo de los estudiantes.",
+          "Apliqué un examen diagnóstico al inicio de la asignatura para identificar el nivel de entrada de los estudiantes y ajustar la planificación y el ritmo de las clases.",
+          "Guié el desarrollo de un proyecto de consola por hitos (por ejemplo, un sistema de gestión de tienda en C++), evaluado con rúbricas por hito y evaluación continua.",
+          "Introduje el desarrollo de aplicaciones de escritorio con Windows Forms en C#, conectando la lógica de programación con interfaces gráficas.",
+          "Diseñé una guía práctica de Git y GitHub para el trabajo en equipo, integrando control de versiones con el desarrollo de habilidades blandas (comunicación, colaboración y responsabilidad compartida).",
+          "Planifiqué la asignatura bajo el modelo por competencias de UNIFRANZ, aplicando aprendizaje basado en retos, evaluación auténtica con instrumentos (rúbricas y listas de cotejo) y tutoría en el entorno virtual de aprendizaje (EVA).",
+          "Completé el SPOC «Gestión de Competencias Docentes para la Transformación Educativa» y el taller «Desarrollo de Personas», aplicando sus productos (planificación de habilidades blandas, IKIGAI docente, comunicación asertiva) directamente en el aula."
         ],
         "en": [
-          "Taught Linear Algebra, Geometric and Analytic Algebra II, and Physics I for Systems, Electronics, and Biomedical Engineering programs.",
-          "Integrated mathematical visualization tools (GeoGebra) into the classroom to support understanding of abstract concepts such as linear transformations and analytic geometry.",
-          "Designed instructional materials and competency-aligned assessments tailored to each engineering program.",
-          "Applied active, competency-based teaching methodologies to foster student participation, logical reasoning, and problem-solving in engineering contexts.",
-          "Developed practical exercises and integrative projects connecting mathematical theory to real-world applications in systems and electronics engineering.",
-          "Monitored individual student performance and implemented reinforcement strategies to improve pass rates.",
-          "Coordinated with the academic department to update curriculum content in line with technological trends and labor market demands."
+          "Taught Programming Fundamentals (PFU-111, Section C) to 55 first-semester Systems Engineering and Digital Innovation students in a blended format (100 hours), using C++ and C#.",
+          "Delivered algorithm and programming content: pseudocode, flowcharts, operator precedence, control structures, loops, functions, arrays and vectors, introduction to OOP, exception handling, and secure coding principles.",
+          "Created exercise guides with answer keys (flowcharts and pseudocode, operator precedence, loops and functions in C++, arrays and vectors) and exams with full solutions to support students' independent work.",
+          "Administered a diagnostic exam at the start of the course to identify students' entry level and adjust lesson planning and pacing.",
+          "Guided the development of a milestone-based console project (e.g., a store management system in C++), assessed with per-milestone rubrics and continuous evaluation.",
+          "Introduced desktop application development with Windows Forms in C#, connecting programming logic with graphical interfaces.",
+          "Designed a hands-on Git and GitHub teamwork guide, combining version control with soft-skill development (communication, collaboration, and shared responsibility).",
+          "Planned the course under UNIFRANZ's competency-based model, applying challenge-based learning, authentic assessment with instruments (rubrics and checklists), and tutoring in the virtual learning environment (VLE).",
+          "Completed the SPOC «Teaching Competency Management for Educational Transformation» and the «People Development» workshop, applying their outputs (soft-skills planning, teaching IKIGAI, assertive communication) directly in class."
         ]
       }
     },
     {
       "role": {
-        "es": "Docente Universitaria de Ingeniería de Sistemas",
-        "en": "University Lecturer of Systems Engineering"
+        "es": "Docente Universitaria – Ciencias Básicas para Ingeniería",
+        "en": "University Lecturer – Basic Sciences for Engineering"
       },
       "company": {
-        "es": "Tecnologico Boliviano Aleman (TECBA)",
+        "es": "Universidad Tecnológica Privada Cosmos (UNITEPC)",
+        "en": "Cosmos Private Technological University (UNITEPC)"
+      },
+      "years": { "es": "09/02/2026 - Actualmente", "en": "02/09/2026 - Currently" },
+      "tasks": {
+        "es": [
+          "Impartí Física I y Álgebra Lineal para Ingeniería de Sistemas e Ingeniería Electrónica, y Álgebra y Geometría Analítica II para Ingeniería Biomédica, en las gestiones 1-2026 y 2-2026 (alrededor de 35 estudiantes por curso en Física I).",
+          "Elaboré 15 guías de práctica de Física I con solucionario: magnitudes y conversiones, MRU, MRUV y caída libre, leyes de Newton, fuerzas y equilibrio, torque, vectores y trabajo, energía mecánica y conservación, potencia, impulso y colisiones, cinemática rotacional y dinámica del cuerpo rígido.",
+          "Elaboré 15 guías de práctica de aula y laboratorio de Álgebra Lineal con solucionario: matrices, eliminación de Gauss, factorización LU, determinantes, regla de Cramer, aplicaciones lineales, polinomio característico, diagonalización y teorema de Cayley-Hamilton.",
+          "Diseñé el plan de clases, la prueba diagnóstica, guías teóricas y guías de estudio por parcial, y formularios de apoyo para facilitar la preparación de los estudiantes.",
+          "Construí bancos de preguntas institucionales por parcial en el formato oficial de UNITEPC para Física I y Álgebra Lineal.",
+          "Elaboré exámenes parciales, examen final (parte teórica y práctica) y examen de segunda instancia, cada uno con solucionario detallado paso a paso.",
+          "Automaticé con Python la generación de guías, exámenes, bancos de preguntas y solucionarios con fórmulas matemáticas nativas de Word, garantizando consistencia y reduciendo el tiempo de preparación de material.",
+          "Integré herramientas de visualización matemática (GeoGebra) en el aula para facilitar la comprensión de conceptos abstractos como transformaciones lineales y geometría analítica.",
+          "Apliqué metodologías activas basadas en competencias, incluyendo exposiciones grupales de estudiantes, para fomentar la participación, el razonamiento lógico y la resolución de problemas.",
+          "Desarrollé ejercicios prácticos que conectan la teoría física y matemática con aplicaciones reales en sistemas, electrónica e ingeniería biomédica.",
+          "Gestioné planillas de evaluación y control de asistencia por carrera (Sistemas, Electrónica y Biomédica), con seguimiento individualizado y estrategias de refuerzo para mejorar los indicadores de aprobación.",
+          "Expuse el webinar «El cerebro detrás del chip: ¿Cómo la Física y el Álgebra potencian la inteligencia artificial?» para la Escuela de Postgrado de UNITEPC (01/10/2026)."
+        ],
+        "en": [
+          "Taught Physics I and Linear Algebra for Systems and Electronics Engineering, and Algebra and Analytic Geometry II for Biomedical Engineering, in the 1-2026 and 2-2026 terms (around 35 students per Physics I course).",
+          "Created 15 Physics I practice guides with answer keys: magnitudes and unit conversions, uniform and accelerated motion, free fall, Newton's laws, forces and equilibrium, torque, vectors and work, mechanical energy and conservation, power, impulse and collisions, rotational kinematics, and rigid-body dynamics.",
+          "Created 15 Linear Algebra classroom and lab practice guides with answer keys: matrices, Gaussian elimination, LU factorization, determinants, Cramer's rule, linear maps, characteristic polynomial, diagonalization, and the Cayley-Hamilton theorem.",
+          "Designed the lesson plan, diagnostic test, theory guides and study guides for each term exam, and formula sheets to support student preparation.",
+          "Built institutional question banks for each exam in UNITEPC's official format for Physics I and Linear Algebra.",
+          "Prepared midterm exams, final exams (theory and practice), and make-up exams, each with a detailed step-by-step answer key.",
+          "Automated the generation of guides, exams, question banks, and answer keys with native Word math equations using Python, ensuring consistency and reducing material preparation time.",
+          "Integrated mathematical visualization tools (GeoGebra) into the classroom to support understanding of abstract concepts such as linear transformations and analytic geometry.",
+          "Applied active, competency-based teaching methodologies, including student group presentations, to foster participation, logical reasoning, and problem-solving.",
+          "Developed practical exercises connecting physics and mathematics theory with real-world applications in systems, electronics, and biomedical engineering.",
+          "Managed grade sheets and attendance records per program (Systems, Electronics, and Biomedical), with individual follow-up and reinforcement strategies to improve pass rates.",
+          "Delivered the webinar «The Brain Behind the Chip: How Physics and Algebra Power Artificial Intelligence» for the UNITEPC Graduate School (10/01/2026)."
+        ]
+      }
+    },
+    {
+      "role": {
+        "es": "Docente Tecnóloga – FATEK Computación (Sistemas Informáticos)",
+        "en": "Technology Lecturer – FATEK Computing (Computer Systems)"
+      },
+      "company": {
+        "es": "Tecnológico Boliviano Alemán (TECBA)",
         "en": "Bolivian German Technological Institute (TECBA)"
       },
-      "years": { "es": "09/02/2026 - Actualmente", "en": "09/02/2026 - Currently" },
+      "years": { "es": "09/02/2026 - Actualmente", "en": "02/09/2026 - Currently" },
       "tasks": {
         "es": [
-          "Impartí cursos de Taller de Sistemas Operativos y Redes de Computadoras I, cubriendo administración de sistemas Linux y Windows y protocolos de comunicación.",
-          "Utilicé Wireshark para el análisis de tráfico de red en sesiones prácticas de laboratorio, reforzando la comprensión de protocolos TCP/IP y diagnóstico de redes.",
-          "Configuré y administré entornos de laboratorio multi-sistema operativo para prácticas de redes, servicios e infraestructura TI.",
-          "Diseñé prácticas de ensamblado y configuración de redes LAN, incluyendo asignación de IPs, subnetting y configuración de switches y routers.",
-          "Elaboré guías de laboratorio y materiales de apoyo para el trabajo autónomo de los estudiantes fuera del horario de clases.",
-          "Evalué habilidades técnicas mediante pruebas prácticas de configuración de sistemas y diagnóstico de fallos en entornos reales."
+          "Impartí Taller de Sistemas Operativos (unos 40 estudiantes) y Redes de Computadoras I (unos 36 estudiantes) en la gestión anual 2026 de la carrera de Sistemas Informáticos.",
+          "Desarrollé el Taller de Sistemas Operativos en seis unidades: fundamentos, máquinas virtuales e hipervisores, administración de recursos (procesador, memoria y dispositivos de E/S), plataforma Windows, plataforma Linux, y contenedores y utilitarios.",
+          "Enseñé administración de Windows con CMD: gestión de directorios, archivos y permisos, redirección, pipes, variables y programación de scripts Batch, además de versiones de Windows Server y servicios con IIS.",
+          "Enseñé administración de Linux (Ubuntu y Fedora): instalación, sistema de archivos, comandos avanzados, redirección y pipes, programación Shell y monitoreo de disco.",
+          "Diseñé prácticas de contenedores con Docker («Mi primer Hola Mundo con Docker», «Mi servidor web en Docker», Dockerfile y gestión de contenedores) y de utilitarios: compresión, antivirus, desfragmentación, clonación y copias de seguridad.",
+          "Desarrollé Redes de Computadoras I en seis unidades: introducción, modelo OSI, modelo TCP/IP, direccionamiento IP y subnetting, cableado estructurado y redes inalámbricas.",
+          "Diseñé escenarios prácticos de subnetting (conversión binaria, 5 y 6 subredes) y ejercicios de plano de cableado estructurado para una oficina de 20 usuarios, con solucionarios.",
+          "Utilicé Cisco Packet Tracer y Wireshark en prácticas de laboratorio para la configuración de redes LAN y el análisis de tráfico, reforzando la comprensión de los protocolos TCP/IP.",
+          "Diseñé prácticas de redes inalámbricas sobre estándares WiFi, intensidad de señal y elaboración de mapas de calor de cobertura.",
+          "Evalué las habilidades técnicas por unidad con el sistema de training de skills E-Tek / Mi-Tek y evaluaciones RAV del modelo TECBA, usando rúbricas y calificando entregas en la plataforma virtual (Moodle).",
+          "Guié a equipos de estudiantes en el proyecto institucional Design Lab, diseñando una sala de máquinas / centro de datos en tres fases, con catálogo de componentes y control de avance.",
+          "Elaboré presentaciones por unidad, cinco tareas por unidad y tareas integradoras con solucionario, crucigramas y material de apoyo para el trabajo autónomo.",
+          "Elaboré informes semanales de avance académico por asignatura conforme al sistema de aseguramiento de calidad de TECBA.",
+          "Fui tutora de tres trabajos de grado (aprobación de tema y tutor el 04/08/2026), con seguimiento mediante informes de monitoreo de actividades académicas, y revisora de perfiles de grado.",
+          "Recibí la distinción por el Día del Maestro Boliviano 2026 como docente tecnóloga y miembro de la Academia Boliviana-Alemana de Ciencia y Tecnología (ABACYT)."
         ],
         "en": [
-          "Taught Operating Systems Workshop and Computer Networks I, covering Linux and Windows system administration and communication protocols.",
-          "Used Wireshark for network traffic analysis in hands-on lab sessions, reinforcing students' understanding of TCP/IP protocols and network diagnostics.",
-          "Set up and administered multi-OS lab environments for network configuration, service management, and IT infrastructure troubleshooting.",
-          "Designed LAN assembly and configuration exercises including IP addressing, subnetting, and switch/router configuration.",
-          "Created lab guides and supplementary materials enabling students to practice independently outside class hours.",
-          "Assessed students' technical skills through practical exams on system configuration and fault diagnosis in real environments."
+          "Taught Operating Systems Workshop (about 40 students) and Computer Networks I (about 36 students) during the 2026 academic year of the Computer Systems program.",
+          "Delivered the Operating Systems Workshop in six units: fundamentals, virtual machines and hypervisors, resource management (processor, memory, and I/O devices), Windows platform, Linux platform, and containers and utilities.",
+          "Taught Windows administration with CMD: directory, file, and permission management, redirection, pipes, variables, and Batch scripting, as well as Windows Server editions and services with IIS.",
+          "Taught Linux administration (Ubuntu and Fedora): installation, file systems, advanced commands, redirection and pipes, Shell scripting, and disk monitoring.",
+          "Designed hands-on container labs with Docker («My first Hello World with Docker», «My web server in Docker», Dockerfile and container management) and system utilities labs: compression, antivirus, defragmentation, cloning, and backups.",
+          "Delivered Computer Networks I in six units: introduction, OSI model, TCP/IP model, IP addressing and subnetting, structured cabling, and wireless networks.",
+          "Designed practical subnetting scenarios (binary conversion, 5 and 6 subnets) and structured cabling floor-plan exercises for a 20-user office, with answer keys.",
+          "Used Cisco Packet Tracer and Wireshark in lab sessions for LAN configuration and traffic analysis, reinforcing students' understanding of TCP/IP protocols.",
+          "Designed wireless networking labs on WiFi standards, signal strength, and coverage heat maps.",
+          "Assessed technical skills per unit using TECBA's E-Tek / Mi-Tek skills training system and RAV evaluations, applying rubrics and grading submissions on the virtual platform (Moodle).",
+          "Guided student teams in the institutional Design Lab project, designing a machine room / data center in three phases, with a component catalog and progress tracking.",
+          "Created unit presentations, five assignments per unit, and integrative assignments with answer keys, crosswords, and supporting material for independent study.",
+          "Prepared weekly academic progress reports per course in line with TECBA's quality assurance system.",
+          "Supervised three graduation projects (topic and advisor approved on 08/04/2026), with follow-up through academic activity monitoring reports, and reviewed thesis proposals.",
+          "Received the 2026 Bolivian Teacher's Day distinction as a technology lecturer and member of the Bolivian-German Academy of Science and Technology (ABACYT)."
         ]
       }
     },
     {
       "role": {
-        "es": "Docente Universitaria de Ingeniería de Sistemas",
-        "en": "University Lecturer of Systems Engineering"
+        "es": "Docente Universitaria – Carrera de Ingeniería de Sistemas y Programa Complementario",
+        "en": "University Lecturer – Systems Engineering Program and Complementary Program"
       },
       "company": {
         "es": "Universidad Adventista de Bolivia (UAB)",
         "en": "Adventist University of Bolivia (UAB)"
       },
-      "years": { "es": "01/02/2023 - Actualmente", "en": "02/01/2023 - Currently" },
+      "years": { "es": "13/02/2023 - Actualmente", "en": "02/13/2023 - Currently" },
       "tasks": {
         "es": [
-          "Impartí cursos de Análisis de Algoritmos, Calidad de Software, Diseño de Compiladores, Ingeniería de Software y Taller de Base de Datos, aplicando metodologías ágiles con Scrum.",
-          "Diseñé y supervisé proyectos de software académicos completos, guiando a los estudiantes desde el análisis de requerimientos hasta el despliegue con buenas prácticas de ingeniería.",
-          "Entrené equipos universitarios para competencias de programación ICPC, con experiencia directa como competidora clasificada a nivel sudamericano (2015, 2016, 2017), con énfasis en optimización de algoritmos.",
-          "Evalué y asesoré proyectos de grado de pregrado y posgrado, guiando el uso de GitHub, Azure DevOps para CI/CD, y Jira y Trello para gestión de proyectos.",
-          "Supervisé la implementación de pruebas unitarias, de integración y automatización con Selenium WebDriver y SpecFlow/Gherkin en proyectos académicos.",
-          "Enseñé diseño e implementación de compiladores, incluyendo análisis léxico, sintáctico y semántico, generación de código intermedio y técnicas de optimización.",
+          "Impartí Calidad de Software, Ingeniería de Software, Análisis de Algoritmos, Diseño de Compiladores, Taller de Programación y Taller de Base de Datos entre 2023 y 2026, en la carrera de Ingeniería de Sistemas y en el Programa Complementario (modalidad virtual con Zoom y Google Classroom).",
+          "Obtuve la calificación de «Destacado» (91/100) en la evaluación docente de Calidad de Software (Paralelos A y B, 89 estudiantes), con 38/40 en observación de clases y 14,45/15 en portafolio docente.",
+          "Obtuve la calificación de «Competente» (89/100) en las evaluaciones docentes de Taller de Base de Datos, destacando metodología, empatía y clima de aula.",
+          "La dirección académica destacó mis programas analíticos registrados en el sistema SUINT con cumplimiento integral de avance, planes de clase propios con grabaciones, material ordenado por unidad en Classroom, rúbricas detalladas con solucionarios y retroalimentación escrita diferenciada por niveles de desempeño.",
+          "Enseñé Calidad de Software (CAL-741) con enfoque práctico: técnicas de caja negra, pruebas de aceptación, estimación de pruebas, gestión de Test Suites y Test Cases en TestLink, fundamentos ISTQB y automatización con Selenium IDE y Katalon Studio.",
+          "Diseñé prácticas y proyectos individuales de pruebas sobre aplicaciones reales (por ejemplo, SwagLabs), cuestionarios ISTQB y guías docentes con solucionario para cada parcial.",
           "Impartí fundamentos de calidad de software: métricas, estándares ISO/IEEE, técnicas de revisión de código y metodologías de pruebas.",
-          "Desarrollé material didáctico sobre estructuras de datos, complejidad algorítmica y paradigmas de programación aplicados a problemas reales de ingeniería.",
-          "Organicé y participé en eventos académicos internacionales sobre tendencias en IA, MCP Servers y detección de errores en Pull Requests, fortaleciendo la vinculación entre academia e industria.",
-          "Apliqué evaluación basada en competencias con rúbricas técnicas para medir habilidades de diseño de sistemas, codificación y testing en estudiantes de ingeniería."
+          "Enseñé Taller de Base de Datos (TAL-546): modelo entidad-relación, transformación al modelo relacional y SQL en MariaDB, PostgreSQL y SQL Server, con vistas, uniones y consultas avanzadas.",
+          "Dicté Taller de Base de Datos en tres paralelos consecutivos (A, B y C) en 1-2026, a 59 estudiantes en 2-2025 y a más de 45 estudiantes en 2-2026, guiando un mini proyecto de base de datos para una clínica y tareas grupales.",
+          "Enseñé diseño e implementación de compiladores (IV semestre, 2-2023): análisis léxico, sintáctico y semántico, árboles de derivación, generación de código intermedio y técnicas de optimización.",
+          "Dicté Taller de Programación (2-2023) y Análisis de Algoritmos (2023 y 2024) en C#: diagramas de flujo, cadenas, árboles, algoritmo del camino más corto y aplicaciones en entorno visual con ListBox y ComboBox.",
+          "Impartí Ingeniería de Software (2024): fundamentos de la ingeniería de software, modelos de proceso, requerimientos y gestión de proyectos con Scrum.",
+          "Elaboré tres exámenes parciales con solucionario y examen de segunda instancia en cada asignatura, además de prácticas y ejercicios resueltos en clase.",
+          "Fui designada facilitadora del módulo de Calidad de Software del Examen de Grado (2023-2), preparando a los postulantes y elaborando el banco de preguntas y respuestas, y formé parte de la comisión coordinadora del Examen de Grado.",
+          "Realicé seguimiento preventivo a estudiantes en riesgo académico, con registro de acompañamientos individuales por asignatura.",
+          "Elaboré el portafolio docente de cada asignatura (planificación, evidencias, instrumentos y resultados) como parte del sistema de evaluación docente.",
+          "Integré herramientas tecnológicas e inteligencia artificial en clase (Teams, MariaDB, Selenium IDE, Google Forms, TestLink), con uso crítico y revisado.",
+          "Diseñé y supervisé proyectos de software académicos completos, guiando a los estudiantes desde el análisis de requerimientos hasta el despliegue con buenas prácticas de ingeniería.",
+          "Supervisé la implementación de pruebas unitarias, de integración y automatización con Selenium WebDriver y SpecFlow/Gherkin en proyectos académicos, y el uso de GitHub, Jira y Trello.",
+          "Entrené equipos universitarios para competencias de programación, con experiencia directa como competidora clasificada al ICPC Sudamericano (2015, 2016 y 2017), con énfasis en optimización de algoritmos.",
+          "Fui expositora del workshop «Servidor MCP con Inteligencia Artificial para detectar errores en Pull Requests» en la III Jornada de Actualización en Ingeniería de Sistemas (27/10/2025), vinculando academia e industria.",
+          "Apliqué evaluación basada en competencias con rúbricas técnicas, listas de cotejo y escalas estimativas, a partir del Diplomado en Educación Superior basado en Competencias."
         ],
         "en": [
-          "Taught Algorithm Analysis, Software Quality, Compiler Design, Software Engineering, and Database Workshop, applying competency-based strategies and agile methodologies with Scrum.",
-          "Designed and supervised complete academic software projects, guiding students from requirements analysis through deployment following software engineering best practices.",
-          "Trained university teams for ICPC programming competitions, drawing on direct experience as a South American regional qualifier (2015, 2016, 2017), with a focus on algorithm optimization.",
-          "Evaluated and supervised undergraduate and graduate thesis projects, guiding the use of GitHub, Azure DevOps for CI/CD, and Jira and Trello for project management.",
-          "Oversaw the implementation of unit, integration, and automation testing using Selenium WebDriver and SpecFlow/Gherkin in academic projects.",
-          "Taught compiler design and implementation, including lexical analysis, parsing, semantic analysis, intermediate code generation, and optimization techniques.",
+          "Taught Software Quality, Software Engineering, Algorithm Analysis, Compiler Design, Programming Workshop, and Database Workshop between 2023 and 2026, in the Systems Engineering program and the Complementary Program (online with Zoom and Google Classroom).",
+          "Rated «Outstanding» (91/100) in the Software Quality teaching evaluation (Sections A and B, 89 students), scoring 38/40 in classroom observation and 14.45/15 in the teaching portfolio.",
+          "Rated «Competent» (89/100) in the Database Workshop teaching evaluations, with methodology, empathy, and classroom climate highlighted.",
+          "Academic management highlighted my course syllabi registered in the SUINT system with full progress compliance, my own lesson plans with recordings, unit-organized material in Classroom, detailed rubrics with answer keys, and written feedback differentiated by performance level.",
+          "Taught Software Quality (CAL-741) with a hands-on approach: black-box techniques, acceptance testing, test estimation, Test Suite and Test Case management in TestLink, ISTQB fundamentals, and automation with Selenium IDE and Katalon Studio.",
+          "Designed individual testing labs and projects on real applications (e.g., SwagLabs), ISTQB quizzes, and instructor guides with answer keys for each exam period.",
           "Delivered software quality fundamentals: metrics, ISO/IEEE standards, code review techniques, and software testing methodologies.",
-          "Developed instructional materials on data structures, algorithmic complexity, and programming paradigms applied to real engineering problems.",
-          "Organized and participated in international academic events on AI trends, MCP Servers, and Pull Request error detection, bridging academia and industry.",
-          "Applied competency-based assessment with technical rubrics to evaluate system design, coding, and testing skills in engineering students."
+          "Taught Database Workshop (TAL-546): entity-relationship modeling, mapping to the relational model, and SQL in MariaDB, PostgreSQL, and SQL Server, including views, joins, and advanced queries.",
+          "Taught Database Workshop in three consecutive sections (A, B, and C) in 1-2026, to 59 students in 2-2025, and to more than 45 students in 2-2026, guiding a clinic database mini-project and group assignments.",
+          "Taught compiler design and implementation (4th semester, 2-2023): lexical, syntactic, and semantic analysis, derivation trees, intermediate code generation, and optimization techniques.",
+          "Taught Programming Workshop (2-2023) and Algorithm Analysis (2023 and 2024) in C#: flowcharts, strings, trees, shortest-path algorithm, and visual applications with ListBox and ComboBox.",
+          "Taught Software Engineering (2024): software engineering fundamentals, process models, requirements, and project management with Scrum.",
+          "Prepared three midterm exams with answer keys and a make-up exam for each course, plus practice sets and exercises solved in class.",
+          "Appointed facilitator of the Software Quality module for the Degree Exam (2023-2), preparing candidates and building the question-and-answer bank, and served on the Degree Exam coordinating committee.",
+          "Provided preventive follow-up for at-risk students, recording individual mentoring sessions for each course.",
+          "Built the teaching portfolio for each course (planning, evidence, instruments, and results) as part of the faculty evaluation system.",
+          "Integrated technology tools and artificial intelligence into class (Teams, MariaDB, Selenium IDE, Google Forms, TestLink), with critical and reviewed use.",
+          "Designed and supervised complete academic software projects, guiding students from requirements analysis through deployment following software engineering best practices.",
+          "Oversaw unit, integration, and automation testing with Selenium WebDriver and SpecFlow/Gherkin in academic projects, as well as the use of GitHub, Jira, and Trello.",
+          "Trained university teams for programming competitions, drawing on direct experience as an ICPC South American qualifier (2015, 2016, and 2017), with a focus on algorithm optimization.",
+          "Speaker at the workshop «MCP Server with Artificial Intelligence to Detect Errors in Pull Requests» at the 3rd Systems Engineering Update Conference (10/27/2025), bridging academia and industry.",
+          "Applied competency-based assessment with technical rubrics, checklists, and rating scales, building on the Diploma in Competency-Based Higher Education."
         ]
       }
     },
     {
       "role": {
-        "es": "Desarrolladora Full Stack Freelance",
-        "en": "Freelance Full Stack Developer"
+        "es": "Tutora, Revisora y Tribunal Examinador de Proyectos de Grado",
+        "en": "Thesis Advisor, Reviewer and Examining Board Member"
+      },
+      "company": {
+        "es": "Universidad Adventista de Bolivia (UAB) y Tecnológico Boliviano Alemán (TECBA)",
+        "en": "Adventist University of Bolivia (UAB) and Bolivian German Technological Institute (TECBA)"
+      },
+      "years": { "es": "29/12/2023 - Actualmente", "en": "12/29/2023 - Currently" },
+      "tasks": {
+        "es": [
+          "Participé en más de 20 proyectos de grado y trabajos dirigidos de Ingeniería de Sistemas como tutora, revisora interna o temática y tribunal examinador interno, en la carrera, el Programa Complementario de la UAB y en TECBA.",
+          "Tutora del proyecto de grado «Sistema web híbrido con IA y OCR para la lectura de medidores de agua» (Huasa-Calle, Cliza), defendido y aprobado el 01/12/2024.",
+          "Tutora del proyecto de grado «Sistema inteligente predictivo con redes neuronales artificiales para riego automatizado en carpas solares» (defensa de tema 25/05/2026).",
+          "Tutora de proyectos de grado con machine learning y aplicaciones móviles: sistema web inteligente para la predicción de productos y ventas, y sistema web y móvil con GPS para el monitoreo de rutas de transporte escolar (2025).",
+          "Tutora del trabajo dirigido «Aplicación web para la gestión de reclamos y sugerencias integrada al Sistema Académico de la UAB» (2025).",
+          "Tutora de tres trabajos de grado en TECBA (2026), realizando seguimiento continuo con informes de monitoreo, revisión de perfil y de capítulos.",
+          "Revisora temática y tribunal del proyecto «PWA con OCR para la gestión de almacén y ventas» de una empresa de repuestos (2024–2025).",
+          "Revisora interna y tribunal de trabajos dirigidos y proyectos de grado en 2025, entre ellos una aplicación web y móvil de hábitos saludables para el Departamento de Interacción Social de la UAB, con informes de revisión y levantamiento de observaciones.",
+          "Tribunal interno del Programa Complementario en proyectos para empresas e instituciones reales: sistema web progresivo y multicanal para pago de servicios (banca), sistema web híbrido con tour virtual para venta de lotes, y sistema web de control de versiones y almacenamiento de programas para una ONG (2023–2024).",
+          "Tribunal interno del proyecto «Aplicación móvil multiplataforma con buscador inteligente basado en embeddings vectoriales», hasta su defensa pública (2026).",
+          "Revisora interna de dos trabajos dirigidos con defensa interna y pública en septiembre de 2026.",
+          "Designada tribunal interno de 8 proyectos de grado del Programa Complementario (noviembre de 2026), elaborando tablas de observaciones individuales para cada postulante.",
+          "Elaboré informes de revisión, tablas de correcciones, cartas de conformidad y actas de defensa, evaluando planteamiento del problema, objetivos, marco teórico, metodología, ingeniería del proyecto, pruebas y conclusiones.",
+          "Orienté a los estudiantes en la aplicación de las guías metodológicas y el reglamento de graduación de la carrera (proyecto de grado, trabajo dirigido y tesis), y en el formato de artículo científico."
+        ],
+        "en": [
+          "Participated in more than 20 Systems Engineering graduation projects and supervised internships as advisor, internal or subject-matter reviewer, and internal examining board member, in the UAB degree program, the UAB Complementary Program, and TECBA.",
+          "Advisor of the graduation project «Hybrid web system with AI and OCR for water meter reading» (Huasa-Calle, Cliza), defended and approved on 12/01/2024.",
+          "Advisor of the graduation project «Predictive intelligent system with artificial neural networks for automated irrigation in solar greenhouses» (topic defense on 05/25/2026).",
+          "Advisor of graduation projects involving machine learning and mobile apps: an intelligent web system for product and sales prediction, and a web and mobile GPS system for school transport route monitoring (2025).",
+          "Advisor of the supervised internship project «Web application for complaint and suggestion management integrated with the UAB Academic System» (2025).",
+          "Advisor of three graduation projects at TECBA (2026), providing continuous follow-up through monitoring reports and proposal and chapter reviews.",
+          "Subject-matter reviewer and examining board member for the project «PWA with OCR for warehouse and sales management» for an auto parts business (2024–2025).",
+          "Internal reviewer and examining board member for supervised internships and graduation projects in 2025, including a web and mobile healthy-habits app for the UAB Social Outreach Department, with review reports and follow-up on observations.",
+          "Internal examining board member for Complementary Program projects for real companies and institutions: a progressive multichannel web system for bill payments (banking), a hybrid web system with a virtual tour for land sales, and a web system for version control and program storage for an NGO (2023–2024).",
+          "Internal examining board member for the project «Cross-platform mobile app with an intelligent search engine based on vector embeddings», through its public defense (2026).",
+          "Internal reviewer of two supervised internship projects with internal and public defenses in September 2026.",
+          "Appointed internal examining board member for 8 Complementary Program graduation projects (November 2026), preparing individual observation tables for each candidate.",
+          "Prepared review reports, correction tables, approval letters, and defense records, evaluating problem statements, objectives, theoretical framework, methodology, project engineering, testing, and conclusions.",
+          "Guided students in applying the program's methodological guides and graduation regulations (graduation project, supervised internship, and thesis), and the scientific article format."
+        ]
+      }
+    },
+    {
+      "role": {
+        "es": "Desarrolladora de Software Staff (Full Stack & QA Automation)",
+        "en": "Staff Software Developer (Full Stack & QA Automation)"
       },
       "company": { "es": "Digital Innovations", "en": "Digital Innovations" },
-      "years": { "es": "01/02/2023 - Actualmente", "en": "02/01/2023 - Currently" },
+      "years": { "es": "10/01/2023 - Actualmente", "en": "01/10/2023 - Currently" },
       "tasks": {
         "es": [
           "Desarrollé APIs RESTful robustas con .NET Core y Entity Framework, aplicando principios SOLID, Clean Architecture y documentación con Swagger, garantizando escalabilidad y mantenibilidad del código.",
@@ -228,6 +389,7 @@
           "Implementé comunicación en tiempo real con SignalR y gestión de datos en caché con Redis, mejorando la latencia y la experiencia de usuario en aplicaciones de alta concurrencia.",
           "Garanticé la calidad del software mediante pruebas unitarias con Jest y MS Test, y automatización de pruebas end-to-end con Selenium WebDriver y SpecFlow/Gherkin.",
           "Gestioné proyectos con metodología Scrum en Jira, control de versiones en GitHub y pipelines de CI/CD en Azure DevOps, obteniendo reconocimiento formal por compromiso y trabajo en equipo.",
+          "Reduje en más del 50% los tiempos de procesamiento de procesos críticos mediante optimización de consultas, caché y eliminación de cuellos de botella.",
           "Identifiqué y resolví timeouts críticos HTTP 504 con uso de CPU al 94% en una API .NET Core, analizando trazas de logs estructurados y aislando el cuello de botella sin herramientas de profiling externas.",
           "Eliminé patrones N+1 de llamadas a microservicios de datos aplicando hoisting de consultas fuera de bucles de procesamiento, reduciendo múltiples llamadas por operación a una sola y mejorando drásticamente el rendimiento de endpoints críticos.",
           "Optimicé la serialización de objetos en Redis eliminando formato innecesario en la serialización JSON, reduciendo el tamaño del payload entre un 40–50% y el tiempo de procesamiento de varios minutos a segundos.",
@@ -242,7 +404,33 @@
           "Centralicé constantes y métodos de conversión en clases compartidas entre capas del backend, eliminando duplicación en múltiples archivos y estandarizando comparaciones con StringComparison.OrdinalIgnoreCase.",
           "Implementé el flujo completo de nuevas columnas de base de datos a través de múltiples capas en proyectos .NET Core, extrayendo identificadores de usuario desde claims JWT del request HTTP entrante.",
           "Corregí fallos silenciosos en flujos de carga de datos en React donde excepciones de red eran capturadas incorrectamente como datos vacíos, protegiendo la experiencia de usuario ante fallos de conectividad.",
-          "Agregué manejo de excepciones HTTP con logging estructurado en repositorios de infraestructura .NET Core que consumen servicios externos, convirtiendo fallos silenciosos en errores trazables y recuperables."
+          "Agregué manejo de excepciones HTTP con logging estructurado en repositorios de infraestructura .NET Core que consumen servicios externos, convirtiendo fallos silenciosos en errores trazables y recuperables.",
+          "Participé en la modernización de una plataforma de generación y publicación masiva de documentos regulatorios para un cliente del sector financiero, con el objetivo de procesar 10 lotes de unos 1.500 documentos cada uno de forma concurrente, sin fallas ni bloqueos.",
+          "Validé el análisis de causa raíz (RCA) de un incidente de lentitud en producción con consultas KQL en Application Insights, correlacionando los lotes retrasados con la saturación del ThreadPool y las re-entregas de mensajes de la cola.",
+          "Elaboré las consultas de perfil de lotes e identifiqué los lotes de los incidentes para diseñar un escenario de carga de «peor día» basado en distribuciones reales de producción.",
+          "Instrumenté telemetría por etapa (espera en cola, espera de slot, composición, accesibilidad AODA, compresión y carga a Azure Blob) en el servicio de procesamiento por lotes y en el servicio web de composición, y construí un workbook en Application Insights con antigüedad de cola, uso de slots, percentiles p50/p95, fallas y bloqueos.",
+          "Diagnostiqué y corregí un defecto de instrumentación de Application Insights en el servicio de procesamiento por lotes, y emití eventos de telemetría para bloqueos y fallas.",
+          "Reemplacé un registro estático de lotes en curso (List compartida entre hilos sin bloqueo) por una estructura thread-safe, eliminando una condición de carrera que impedía volver a tomar lotes hasta reiniciar el servicio.",
+          "Agregué un límite de concurrencia dedicado (LimitedConcurrencyLevelTaskScheduler) al carril de importación/exportación, que corría sin límite y provocaba inanición del ThreadPool y bloqueos en importaciones grandes.",
+          "Implementé un límite global de procesos pesados a nivel de máquina (SemaphoreSlim) alrededor de cada proceso externo (motor de composición Exstream, compresión cpdf, curl) y un presupuesto para la conversión de accesibilidad, evitando que 10 lotes concurrentes lanzaran más de 50 procesos nativos a la vez.",
+          "Conecté la telemetría de Application Insights en los nuevos servicios de la arquitectura orientada a eventos (Azure Functions .NET 8, servicio Windows y contenedor Docker en Linux) y registré las excepciones con contexto de lote y etapa (BatchId/Stage).",
+          "Corregí fallas silenciosas en la publicación de eventos a Azure Event Grid y una vulnerabilidad de XSS reflejado en la página de error del portal.",
+          "Monté un fixture de SQL Server real para pruebas de integración del orquestador que demostró el cierre de una condición de carrera en la finalización de lotes.",
+          "Cerré hallazgos de la máquina de estados del orquestador: los lotes sin documentos quedaban en cola para siempre (ahora se resuelven como omitidos) y se rechazan los request IDs duplicados antes de reclamar un lote, garantizando idempotencia.",
+          "Aseguré el vaciado de la telemetría al apagar las Azure Functions para que las trazas exportadas no se perdieran en silencio.",
+          "Resolví tickets de soporte de producción en el servicio de composición de documentos: selección correcta del motor Exstream de doble byte para gráficos, aceptación de diagnósticos severos conocidos como inofensivos verificando el PDF producido y limpieza de retornos de carro en campos de texto y tablas antes de la composición.",
+          "Resolví un incidente de producción en el que la compresión rompía los PDF de libros, fijando la versión de la herramienta cpdf en el contenedor de procesamiento.",
+          "Mejoré el portal ASP.NET WebForms: un diálogo que explica por qué falló un lote, una importación/exportación o un libro aunque ningún documento haya empezado, y que ya no se reabre solo; además corregí el error de ViewState MAC entre el inicio de sesión y el primer postback, y evité que import/export alterara valores eliminados.",
+          "Implementé la observabilidad de infraestructura con Grafana sobre Azure Monitor y Application Insights: inventario y métricas de máquinas virtuales, dashboards y reglas de alerta aprovisionados como código y desplegados con Bicep.",
+          "Desarrollé en Python un vigilante de alertas que consulta SQL Server y Application Insights y notifica por correo (SendGrid) las excepciones por lote, los timeouts de infraestructura y los mensajes que superan el tamaño permitido en la cola.",
+          "Automaticé pruebas end-to-end y de carga con Playwright y TypeScript: escenario de «peor día», lotes por compañía con y sin accesibilidad AODA y verificación del límite de concurrencia del carril de importación/exportación, con reporte de métricas.",
+          "Participé en drills de resiliencia, como la muerte del worker en mitad de un lote, para verificar la recuperación automática.",
+          "Participé en la medición de la ruta legacy frente a la nueva arquitectura (67 corridas cronometradas en 14 casos de PDF): la nueva ruta fue un 27% más rápida en lotes grandes y 2,2 veces más rápida en blackline, y se detectó que la rama de accesibilidad legacy reportaba éxito sin entregar el archivo.",
+          "Documenté la arquitectura y el almacenamiento en Azure (colas, contenedores, tablas, Service Bus) con informes y diagramas, y preparé la presentación técnica del nuevo pipeline para los stakeholders.",
+          "Planifiqué el rediseño de la interfaz del portal en unos 40 tickets: design system, layouts, login, componentes compartidos, accesibilidad, responsive e idiomas en-US/fr-CA.",
+          "Analicé y documenté la arquitectura de una plataforma de compliance de microservicios (.NET 10, Duende IdentityServer, Blazor WebAssembly, Azure Functions, Service Bus, RabbitMQ, Power BI) para incorporarme al equipo.",
+          "Trabajé por milestones con gates de evidencia en Jira y pull requests revisados en Azure DevOps, coordinando con equipos distribuidos en inglés.",
+          "Recibí dos certificados de reconocimiento de la empresa (2026): por compromiso, dedicación y trabajo en equipo, y por trayectoria y aporte al crecimiento del equipo."
         ],
         "en": [
           "Developed robust RESTful APIs with .NET Core and Entity Framework, applying SOLID principles, Clean Architecture, and Swagger documentation to ensure scalable and maintainable code.",
@@ -252,6 +440,7 @@
           "Implemented real-time communication with SignalR and Redis caching to improve latency and user experience in high-concurrency applications.",
           "Ensured software quality through unit testing with Jest and MS Test, and end-to-end test automation with Selenium WebDriver and SpecFlow/Gherkin.",
           "Managed projects using Scrum methodology in Jira, version control in GitHub, and CI/CD pipelines in Azure DevOps, receiving formal recognition for commitment and teamwork.",
+          "Reduced processing times of critical processes by more than 50% through query optimization, caching, and bottleneck removal.",
           "Identified and resolved critical HTTP 504 timeouts with 94% CPU usage in a .NET Core API, analyzing structured logs and isolating the processing bottleneck without external profiling tools.",
           "Eliminated N+1 call patterns to data microservices by hoisting pre-fetch queries outside processing loops, reducing multiple calls per operation to a single one and dramatically improving critical endpoint performance.",
           "Optimized Redis object serialization by removing unnecessary indented JSON formatting, cutting payload size by 40–50% and reducing processing time from several minutes to seconds for large objects.",
@@ -266,14 +455,40 @@
           "Centralized constants and conversion methods into shared cross-layer classes in the .NET Core backend, eliminating duplication across multiple files and standardizing comparisons with StringComparison.OrdinalIgnoreCase.",
           "Implemented the full propagation pipeline for new database columns across multiple layers in .NET Core projects, extracting user identifiers from JWT claims of the incoming HTTP request.",
           "Fixed silent failures in React data loading flows where network exceptions were incorrectly caught and treated as empty data, protecting user experience against connectivity failures.",
-          "Added structured HTTP exception handling with warning logging in .NET Core infrastructure repositories consuming external services, converting silent failures into traceable and recoverable errors."
+          "Added structured HTTP exception handling with warning logging in .NET Core infrastructure repositories consuming external services, converting silent failures into traceable and recoverable errors.",
+          "Contributed to modernizing a high-volume regulatory document generation and publishing platform for a financial services client, aiming to process 10 batches of about 1,500 documents each concurrently with no failures or stalls.",
+          "Validated the root cause analysis (RCA) of a production slowness incident with KQL queries in Application Insights, correlating delayed batches with ThreadPool saturation and queue message redelivery.",
+          "Built batch profile queries and identified incident batches to design a «worst day» load scenario based on real production distributions.",
+          "Instrumented per-stage telemetry (queue wait, slot wait, composition, AODA accessibility, compression, and Azure Blob upload) in the batch processing service and the composition web service, and built an Application Insights workbook with queue age, slot utilization, p50/p95 percentiles, failures, and stalls.",
+          "Diagnosed and fixed an Application Insights instrumentation defect in the batch processing service, and emitted telemetry events for stalls and failures.",
+          "Replaced a static in-flight batch registry (a List shared across threads without locking) with a thread-safe structure, eliminating a race condition that prevented batches from being picked up again until a service restart.",
+          "Added a dedicated concurrency cap (LimitedConcurrencyLevelTaskScheduler) to the import/export lane, which ran unbounded and caused ThreadPool starvation and stalls on large imports.",
+          "Implemented a machine-wide heavy-process cap (SemaphoreSlim) around every external process (Exstream composition engine, cpdf compression, curl) and an accessibility conversion budget, preventing 10 concurrent batches from spawning more than 50 native processes at once.",
+          "Wired Application Insights telemetry into the new event-driven services (.NET 8 Azure Functions, a Windows Service, and a Linux Docker container) and tracked exceptions with batch and stage context (BatchId/Stage).",
+          "Fixed silent failures when publishing events to Azure Event Grid and a reflected XSS vulnerability on the portal's error page.",
+          "Stood up a real SQL Server fixture for orchestrator integration tests, proving that a batch completion race condition was closed.",
+          "Closed orchestrator state-machine findings: zero-document batches stayed queued forever (now resolved as skipped), and duplicate request IDs are rejected before a batch is claimed, ensuring idempotency.",
+          "Ensured telemetry is flushed on Azure Functions shutdown so exported traces are not silently dropped.",
+          "Resolved production support tickets in the document composition service: correct selection of the double-byte Exstream engine for charts, accepting known-harmless severe diagnostics while verifying the produced PDF, and stripping carriage returns from text and table fields before composition.",
+          "Resolved a production incident where compression broke book PDFs by pinning the cpdf tool version in the processing container.",
+          "Improved the ASP.NET WebForms portal: a dialog that explains why a batch, import/export job, or book failed even when no document started, and no longer reopens on its own; also fixed the ViewState MAC error between sign-in and the first postback, and prevented import/export from altering removed values.",
+          "Implemented infrastructure observability with Grafana on Azure Monitor and Application Insights: VM inventory and metrics, dashboards and alert rules provisioned as code and deployed with Bicep.",
+          "Developed a Python alert watcher that queries SQL Server and Application Insights and sends email notifications (SendGrid) for per-batch exceptions, infrastructure timeouts, and queue messages exceeding the allowed size.",
+          "Automated end-to-end and load tests with Playwright and TypeScript: a «worst day» scenario, per-company batches with and without AODA accessibility, and verification of the import/export lane concurrency cap, with metrics reporting.",
+          "Took part in resilience drills, such as killing the worker mid-batch, to verify automatic recovery.",
+          "Took part in measuring the legacy path against the new architecture (67 timed runs across 14 PDF cases): the new path was 27% faster on large batches and 2.2× faster on blackline, and the legacy accessibility branch was found to report success without delivering the file.",
+          "Documented the Azure architecture and storage (queues, containers, tables, Service Bus) with reports and diagrams, and prepared the technical presentation of the new pipeline for stakeholders.",
+          "Planned the portal UI redesign in about 40 tickets: design system, layouts, login, shared components, accessibility, responsive design, and en-US/fr-CA localization.",
+          "Analyzed and documented the architecture of a microservices compliance platform (.NET 10, Duende IdentityServer, Blazor WebAssembly, Azure Functions, Service Bus, RabbitMQ, Power BI) to onboard onto the team.",
+          "Worked in milestones with evidence gates in Jira and reviewed pull requests in Azure DevOps, coordinating with distributed English-speaking teams.",
+          "Received two company recognition certificates (2026): for commitment, dedication, and teamwork, and for career and contribution to the team's growth."
         ]
       }
     },
     {
       "role": { "es": "Full Stack Developer", "en": "Full Stack Developer" },
       "company": { "es": "Jalasoft", "en": "Jalasoft" },
-      "years": { "es": "01/07/2022 - 01/09/2022", "en": "07/01/2022 - 09/01/2022" },
+      "years": { "es": "01/07/2022 - 30/09/2022", "en": "07/01/2022 - 09/30/2022" },
       "tasks": {
         "es": [
           "Desarrollé el backend en C# con LINQ y Entity Framework para integración con bases de datos MongoDB, aplicando principios de POO y SOLID.",
@@ -284,7 +499,8 @@
           "Gestioné el control de versiones con GitLab aplicando estrategias de branching, revisión de código y flujos de integración colaborativa.",
           "Participé en reuniones de planificación y retrospectivas bajo metodología Scrum, colaborando en la estimación de historias de usuario y priorización del backlog.",
           "Realicé revisiones de código identificando mejoras de rendimiento, seguridad y mantenibilidad en el código del equipo.",
-          "Documenté endpoints y flujos de negocio para facilitar la integración entre equipos frontend y backend."
+          "Documenté endpoints y flujos de negocio para facilitar la integración entre equipos frontend y backend.",
+          "Obtuve la certificación Jalasoft Certified Software Development Professional (30/12/2022)."
         ],
         "en": [
           "Developed the backend in C# using LINQ and Entity Framework for MongoDB database integration, applying OOP and SOLID principles.",
@@ -295,14 +511,15 @@
           "Managed version control with GitLab, applying branching strategies, code reviews, and collaborative integration workflows.",
           "Participated in Scrum planning and retrospective meetings, collaborating on user story estimation and backlog prioritization.",
           "Conducted code reviews identifying performance, security, and maintainability improvements in the team's code.",
-          "Documented API endpoints and business flows to facilitate integration between frontend and backend teams."
+          "Documented API endpoints and business flows to facilitate integration between frontend and backend teams.",
+          "Earned the Jalasoft Certified Software Development Professional certification (12/30/2022)."
         ]
       }
     },
     {
       "role": { "es": "Full Stack Developer", "en": "Full Stack Developer" },
-      "company": { "es": "Jala Foundation", "en": "Jala Foundation" },
-      "years": { "es": "01/11/2021 - 01/06/2022", "en": "11/01/2021 - 06/01/2022" },
+      "company": { "es": "Fundación Jala", "en": "Jala Foundation" },
+      "years": { "es": "15/11/2021 - 30/06/2022", "en": "11/15/2021 - 06/30/2022" },
       "tasks": {
         "es": [
           "Desarrollé APIs REST en .NET Core y ASP.NET integrando bases de datos SQL Server y SQLite con Entity Framework, aplicando Clean Architecture y principios SOLID.",
@@ -334,11 +551,11 @@
     },
     {
       "role": {
-        "es": "Backend Developer (Unity Juego Multijugador)",
-        "en": "Backend Developer (Unity Multiplayer Game)"
+        "es": "Programadora Junior – Backend (Juego Multijugador en Unity)",
+        "en": "Junior Programmer – Backend (Unity Multiplayer Game)"
       },
-      "company": { "es": "Usyit", "en": "Usyit" },
-      "years": { "es": "01/01/2021 - 01/04/2021", "en": "01/01/2021 - 04/01/2021" },
+      "company": { "es": "Usyit S.R.L.", "en": "Usyit S.R.L." },
+      "years": { "es": "13/01/2021 - 08/04/2021", "en": "01/13/2021 - 04/08/2021" },
       "tasks": {
         "es": [
           "Implementé la lógica de servidor multijugador y gestión de conexiones en tiempo real con C# y PlayFab, garantizando estabilidad y baja latencia en sesiones concurrentes.",
@@ -365,42 +582,56 @@
       }
     },
     {
-      "role": { "es": "Backend Developer", "en": "Backend Developer" },
-      "company": {
-        "es": "Academia Boliviana de Historia Militar",
-        "en": "Bolivian Academy of Military History"
+      "role": {
+        "es": "Administradora de Base de Datos / Backend Developer",
+        "en": "Database Administrator / Backend Developer"
       },
-      "years": { "es": "01/04/2020 - 01/09/2020", "en": "04/01/2020 - 09/01/2020" },
+      "company": {
+        "es": "Academia Boliviana de Historia Militar – Filial Cochabamba",
+        "en": "Bolivian Academy of Military History – Cochabamba Branch"
+      },
+      "years": { "es": "20/04/2020 - 29/09/2020", "en": "04/20/2020 - 09/29/2020" },
       "tasks": {
         "es": [
+          "Implementé la base de datos de la biblioteca de historia militar y participé en el diseño de los sistemas de información de la institución.",
           "Administré y mantuve la base de datos central institucional en MySQL y MariaDB, garantizando disponibilidad, integridad y seguridad de la información.",
           "Optimicé el rendimiento de consultas complejas mediante creación de índices, análisis de planes de ejecución y refactorización de procedimientos almacenados.",
           "Implementé procedimientos almacenados, funciones y triggers para automatizar validaciones y reglas de negocio a nivel de base de datos.",
           "Desarrollé flujos de trabajo digitales para registro y gestión de documentos institucionales, reduciendo errores manuales y mejorando la trazabilidad.",
           "Diseñé e implementé estrategias de backup y recuperación de datos para proteger la información ante fallos del sistema.",
           "Generé reportes periódicos a partir de consultas SQL avanzadas para apoyar la toma de decisiones de la dirección institucional.",
-          "Capacité al personal administrativo en el uso correcto del sistema de gestión de base de datos, reduciendo incidencias por errores de operación."
+          "Capacité al personal administrativo en el uso correcto del sistema de gestión de base de datos, reduciendo incidencias por errores de operación.",
+          "Recibí un memorándum de felicitación por mi colaboración en la exposición histórica «Gigantes del Boquerón»."
         ],
         "en": [
+          "Implemented the military history library database and participated in designing the institution's information systems.",
           "Administered and maintained the central institutional database in MySQL and MariaDB, ensuring availability, integrity, and security of records.",
           "Optimized complex query performance through index creation, execution plan analysis, and stored procedure refactoring.",
           "Implemented stored procedures, functions, and triggers to automate validations and enforce business rules at the database level.",
           "Developed digital workflows for institutional document registration and record management, reducing manual errors and improving data traceability.",
           "Designed and implemented backup and data recovery strategies to protect information against system failures.",
           "Generated periodic reports from advanced SQL queries to support institutional management decision-making.",
-          "Trained administrative staff in the correct use of the database management system, reducing operation-related incidents."
+          "Trained administrative staff in the correct use of the database management system, reducing operation-related incidents.",
+          "Received a letter of commendation for my collaboration in the historical exhibition «Gigantes del Boquerón»."
         ]
       }
     },
     {
-      "role": { "es": "Desarrolladora Full Stack", "en": "Full Stack Developer" },
-      "company": { "es": "UTIC - EMI", "en": "UTIC - EMI" },
-      "years": { "es": "01/03/2020 - 01/05/2020", "en": "03/01/2020 - 05/01/2020" },
+      "role": {
+        "es": "Pasante Desarrolladora Full Stack (240 horas)",
+        "en": "Full Stack Developer Intern (240 hours)"
+      },
+      "company": {
+        "es": "UTIC – Escuela Militar de Ingeniería (EMI)",
+        "en": "UTIC – Military School of Engineering (EMI)"
+      },
+      "years": { "es": "10/03/2020 - 30/05/2020", "en": "03/10/2020 - 05/30/2020" },
       "tasks": {
         "es": [
+          "Implementé la base de datos de la biblioteca de la EMI como parte de la pasantía de 240 horas en la Unidad de Tecnologías de Información y Comunicación.",
           "Desarrollé el backend en .NET con conexión a bases de datos MariaDB, implementando procedimientos almacenados, funciones y vistas para consultas avanzadas y reportes institucionales.",
           "Implementé la capa de acceso a datos con patrón Repository en .NET, separando la lógica de negocio de las consultas SQL para mayor mantenibilidad.",
-          "Construí el frontend con HTML, TypeScript, CSS y jQuery para formularios dinámicos en Angular, asegurando una interfaz funcional y responsiva.",
+          "Construí el frontend con Angular, TypeScript, HTML, CSS y jQuery para formularios dinámicos, asegurando una interfaz funcional y responsiva.",
           "Desarrollé componentes Angular reutilizables con TypeScript para formularios reactivos con validación en tiempo real y retroalimentación visual al usuario.",
           "Participé en el análisis, diseño y creación de la estructura completa de la base de datos, definiendo entidades, relaciones y restricciones de integridad.",
           "Diseñé e implementé vistas SQL y reportes dinámicos para la generación de documentación institucional con datos en tiempo real.",
@@ -408,9 +639,10 @@
           "Realicé pruebas funcionales y de integración para validar la correcta interacción entre el frontend Angular y los servicios backend .NET."
         ],
         "en": [
+          "Implemented the EMI library database as part of a 240-hour internship at the Information and Communication Technologies Unit.",
           "Developed the backend in .NET with MariaDB connectivity, implementing stored procedures, functions, and views for advanced queries and institutional reports.",
           "Implemented the data access layer with Repository pattern in .NET, separating business logic from SQL queries for improved maintainability.",
-          "Built the frontend using HTML, TypeScript, CSS, and jQuery for dynamic reactive forms in Angular, ensuring a functional and responsive interface.",
+          "Built the frontend using Angular, TypeScript, HTML, CSS, and jQuery for dynamic forms, ensuring a functional and responsive interface.",
           "Developed reusable Angular components with TypeScript for reactive forms with real-time validation and visual user feedback.",
           "Participated in the analysis, design, and creation of the complete database structure, defining entities, relationships, and integrity constraints.",
           "Designed and implemented SQL views and dynamic reports for generating institutional documentation with real-time data.",
@@ -423,29 +655,8 @@
   "education": [
     {
       "degree": {
-        "es": "Tecnico en Hardware y Software en Telefonía Móvil",
-        "en": "Technician in Mobile Phone Hardware and Software"
-      },
-      "institution": {
-        "es": "Centro de Enseñanza e Innovación Tecnológica (UMSS)",
-        "en": "Center of Teaching and Technological Innovation (UMSS)"
-      },
-      "location": { "es": "Cochabamba, Bolivia", "en": "Cochabamba, Bolivia" },
-      "years": { "es": "28/02/2016 - 25/03/2016", "en": "02/28/2016 - 03/25/2016" }
-    },
-    {
-      "degree": { "es": "Ingeniería de Sistemas", "en": "Systems Engineering" },
-      "institution": {
-        "es": "Escuela Militar de Ingeniería (EMI)",
-        "en": "Military School of Engineering (EMI)"
-      },
-      "location": { "es": "Cochabamba, Bolivia", "en": "Cochabamba, Bolivia" },
-      "years": { "es": "01/02/2015 - 07/22/2020", "en": "02/01/2015 - 22/07/2020" }
-    },
-    {
-      "degree": {
-        "es": "Diplomado en Educación Superior",
-        "en": "Diploma in Higher Education"
+        "es": "Diplomado en Educación Superior basado en Competencias (200 horas)",
+        "en": "Diploma in Competency-Based Higher Education (200 hours)"
       },
       "institution": {
         "es": "Universidad Adventista de Bolivia (UAB)",
@@ -453,16 +664,72 @@
       },
       "location": { "es": "Cochabamba, Bolivia", "en": "Cochabamba, Bolivia" },
       "years": { "es": "01/01/2023 - 16/11/2023", "en": "01/01/2023 - 11/16/2023" }
+    },
+    {
+      "degree": {
+        "es": "Ingeniería de Sistemas – Licenciatura (Título en Provisión Nacional)",
+        "en": "Systems Engineering – Bachelor's Degree (National Professional Title)"
+      },
+      "institution": {
+        "es": "Escuela Militar de Ingeniería (EMI)",
+        "en": "Military School of Engineering (EMI)"
+      },
+      "location": { "es": "Cochabamba, Bolivia", "en": "Cochabamba, Bolivia" },
+      "years": { "es": "01/02/2015 - 22/07/2020", "en": "02/01/2015 - 07/22/2020" }
     }
   ],
   "achievements": [
     {
       "title": {
-        "es": "Reconocimiento por el compromiso, dedicacion, esfuerzo constante y trabajo en equipo",
+        "es": "Calificación «Destacado» (91/100) en la evaluación docente de Calidad de Software – Programa Complementario",
+        "en": "«Outstanding» Rating (91/100) in the Software Quality Teaching Evaluation – Complementary Program"
+      },
+      "company": {
+        "es": "Universidad Adventista de Bolivia (UAB)",
+        "en": "Adventist University of Bolivia (UAB)"
+      },
+      "year": { "es": "01/12/2026", "en": "12/01/2026" }
+    },
+    {
+      "title": {
+        "es": "Calificación «Competente» (89/100) en la evaluación docente de Taller de Base de Datos – Programa Complementario",
+        "en": "«Competent» Rating (89/100) in the Database Workshop Teaching Evaluation – Complementary Program"
+      },
+      "company": {
+        "es": "Universidad Adventista de Bolivia (UAB)",
+        "en": "Adventist University of Bolivia (UAB)"
+      },
+      "year": { "es": "13/06/2026", "en": "06/13/2026" }
+    },
+    {
+      "title": {
+        "es": "Ponente del webinar «El cerebro detrás del chip: ¿Cómo la Física y el Álgebra potencian la inteligencia artificial?»",
+        "en": "Speaker at the Webinar «The Brain Behind the Chip: How Physics and Algebra Power Artificial Intelligence»"
+      },
+      "company": {
+        "es": "Escuela de Postgrado – UNITEPC",
+        "en": "Graduate School – UNITEPC"
+      },
+      "year": { "es": "01/10/2026", "en": "10/01/2026" }
+    },
+    {
+      "title": {
+        "es": "Distinción por el Día del Maestro Boliviano como Docente Tecnóloga y miembro de la academia ABACYT",
+        "en": "Bolivian Teacher's Day Distinction as Technology Lecturer and Member of the ABACYT Academy"
+      },
+      "company": {
+        "es": "Tecnológico Boliviano Alemán (TECBA)",
+        "en": "Bolivian German Technological Institute (TECBA)"
+      },
+      "year": { "es": "08/06/2026", "en": "06/08/2026" }
+    },
+    {
+      "title": {
+        "es": "Reconocimiento por el compromiso, dedicación, esfuerzo constante y trabajo en equipo",
         "en": "Recognition for Commitment, Dedication, Constant Effort, and Teamwork"
       },
       "company": { "es": "Digital Innovations", "en": "Digital Innovations" },
-      "year": { "en": "05/09/2026", "es": "09/05/2026" }
+      "year": { "es": "09/05/2026", "en": "05/09/2026" }
     },
     {
       "title": {
@@ -470,36 +737,53 @@
         "en": "Recognition for Career and Commitment Throughout the Tenure at the Company"
       },
       "company": { "es": "Digital Innovations", "en": "Digital Innovations" },
-      "year": { "en": "05/09/2026", "es": "09/05/2026" }
+      "year": { "es": "09/05/2026", "en": "05/09/2026" }
     },
     {
       "title": {
-        "es": "Coach en Campeonato de Programación",
-        "en": "Programming Championship Coach"
+        "es": "Expositora del workshop «Servidor MCP con Inteligencia Artificial para detectar errores en Pull Requests» – III Jornada de Actualización en Ingeniería de Sistemas",
+        "en": "Speaker at the Workshop «MCP Server with Artificial Intelligence to Detect Errors in Pull Requests» – 3rd Systems Engineering Update Conference"
       },
-      "company": { "es": "Cocha Somos Innovación", "en": "Cocha Somos Innovación" },
-      "year": { "en": "07/27/2023", "es": "27/07/2023" }
+      "company": {
+        "es": "Universidad Adventista de Bolivia (UAB)",
+        "en": "Adventist University of Bolivia (UAB)"
+      },
+      "year": { "es": "27/10/2025", "en": "10/27/2025" }
     },
     {
       "title": {
-        "es": "Coach en Campeonato de Programación",
-        "en": "Programming Championship Coach"
+        "es": "Designación como Facilitadora del módulo de Calidad de Software – Examen de Grado de Ingeniería de Sistemas",
+        "en": "Appointed Facilitator of the Software Quality Module – Systems Engineering Degree Exam"
       },
-      "company": { "es": "Cocha Somos Innovación", "en": "Cocha Somos Innovación" },
-      "year": { "en": "07/27/2023", "es": "27/07/2023" }
+      "company": {
+        "es": "Universidad Adventista de Bolivia (UAB)",
+        "en": "Adventist University of Bolivia (UAB)"
+      },
+      "year": { "es": "21/08/2023", "en": "08/21/2023" }
+    },
+    {
+      "title": {
+        "es": "Coach en el 2do Campeonato de Programación «Cocha Somos Innovación 2023»",
+        "en": "Coach at the 2nd Programming Championship «Cocha Somos Innovación 2023»"
+      },
+      "company": {
+        "es": "AssureSoft y Alcaldía de Cochabamba",
+        "en": "AssureSoft and Cochabamba Municipality"
+      },
+      "year": { "es": "27/07/2023", "en": "07/27/2023" }
     },
     {
       "title": {
         "es": "Reconocimiento por colaboración en Exposición Histórica Gigantes del Boquerón",
         "en": "Recognition for Collaboration in the Historical Exhibition 'Gigantes del Boquerón'"
       },
-      "company": { "es": "ABHM", "en": "ABHM" },
+      "company": { "es": "Academia Boliviana de Historia Militar (ABHM)", "en": "Bolivian Academy of Military History (ABHM)" },
       "year": { "es": "26/10/2020", "en": "10/26/2020" }
     },
     {
       "title": {
-        "es": "Primer Lugar Categoría Avanzada CTF-END GAME",
-        "en": "First Place – Advanced Category – CTF END GAME"
+        "es": "Primer Lugar Categoría Avanzada CTF-END GAME (Ciberseguridad)",
+        "en": "First Place – Advanced Category – CTF END GAME (Cybersecurity)"
       },
       "company": {
         "es": "Escuela Militar de Ingeniería (EMI)",
@@ -509,10 +793,10 @@
     },
     {
       "title": {
-        "es": "Clasificación ICPC Sudamericano 2017",
-        "en": "ICPC South American Regional Qualification 2017"
+        "es": "Clasificación y Mención Honorable – Competencia Sudamericana de Programación ICPC 2017 (sede Sucre)",
+        "en": "Qualification and Honorable Mention – ICPC South American Programming Contest 2017 (Sucre)"
       },
-      "company": { "es": "ACM-ICPC", "en": "ACM-ICPC" },
+      "company": { "es": "Fundación ACM-ICPC", "en": "ACM-ICPC Foundation" },
       "year": { "es": "01/11/2017", "en": "11/01/2017" }
     },
     {
@@ -522,10 +806,10 @@
     },
     {
       "title": {
-        "es": "Clasificación ICPC Sudamericano 2016",
-        "en": "ICPC South American Regional Qualification 2016"
+        "es": "Clasificación y Mención Honorable – Competencia Sudamericana de Programación ICPC 2016 (sede La Paz)",
+        "en": "Qualification and Honorable Mention – ICPC South American Programming Contest 2016 (La Paz)"
       },
-      "company": { "es": "ACM-ICPC", "en": "ACM-ICPC" },
+      "company": { "es": "Fundación ACM-ICPC", "en": "ACM-ICPC Foundation" },
       "year": { "es": "01/11/2016", "en": "11/01/2016" }
     },
     {
@@ -535,10 +819,29 @@
     },
     {
       "title": {
-        "es": "Clasificación ICPC Sudamericano 2015",
-        "en": "ICPC South American Regional Qualification 2015"
+        "es": "Expositora en la Feria de Robótica (proyecto de robótica con Arduino)",
+        "en": "Speaker at the Robotics Fair (Arduino robotics project)"
       },
-      "company": { "es": "ACM-ICPC", "en": "ACM-ICPC" },
+      "company": { "es": "INFOCAL", "en": "INFOCAL" },
+      "year": { "es": "29/10/2016", "en": "10/29/2016" }
+    },
+    {
+      "title": {
+        "es": "Memorándum por destacada participación en la Competencia Nacional ACM-ICPC (2015 y 2016)",
+        "en": "Commendation Letter for Outstanding Participation in the ACM-ICPC National Competition (2015 and 2016)"
+      },
+      "company": {
+        "es": "Escuela Militar de Ingeniería (EMI)",
+        "en": "Military School of Engineering (EMI)"
+      },
+      "year": { "es": "01/12/2016", "en": "12/01/2016" }
+    },
+    {
+      "title": {
+        "es": "Clasificación y Mención Honorable – Competencia Sudamericana de Programación ICPC 2015 (sede Yacuiba)",
+        "en": "Qualification and Honorable Mention – ICPC South American Programming Contest 2015 (Yacuiba)"
+      },
+      "company": { "es": "Fundación ACM-ICPC", "en": "ACM-ICPC Foundation" },
       "year": { "es": "01/11/2015", "en": "11/01/2015" }
     },
     {
@@ -548,35 +851,92 @@
     },
     {
       "title": { "es": "Beca por Excelencia Académica", "en": "Academic Excellence Scholarship" },
-      "company": { "es": "EMI", "en": "EMI" },
+      "company": { "es": "Escuela Militar de Ingeniería (EMI)", "en": "Military School of Engineering (EMI)" },
       "year": { "es": "01/02/2017 - 01/12/2017", "en": "02/01/2017 - 12/01/2017" }
     },
     {
       "title": { "es": "Beca por Excelencia Académica", "en": "Academic Excellence Scholarship" },
-      "company": { "es": "EMI", "en": "EMI" },
+      "company": { "es": "Escuela Militar de Ingeniería (EMI)", "en": "Military School of Engineering (EMI)" },
       "year": { "es": "01/02/2016 - 01/12/2016", "en": "02/01/2016 - 12/01/2016" }
     }
   ],
   "certifications": [
     {
       "name": {
-        "es": "Diseño + IA: Como convertirte en un UX/UI todo terreno",
-        "en": "Design + AI: Become a Versatile UX/UI Professional"
+        "es": "Taller «Desarrollo de Personas»: habilidades blandas, IKIGAI docente y comunicación asertiva",
+        "en": "«People Development» Workshop: Soft Skills, Teaching IKIGAI, and Assertive Communication"
+      },
+      "issuer": {
+        "es": "Universidad Privada Franz Tamayo (UNIFRANZ)",
+        "en": "Franz Tamayo Private University (UNIFRANZ)"
+      },
+      "year": { "es": "15/11/2026", "en": "11/15/2026" },
+      "hours": { "es": "", "en": "" }
+    },
+    {
+      "name": {
+        "es": "SPOC «Gestión de Competencias Docentes para la Transformación Educativa» Ver. 2",
+        "en": "SPOC «Teaching Competency Management for Educational Transformation» v2"
+      },
+      "issuer": {
+        "es": "Universidad Privada Franz Tamayo (UNIFRANZ)",
+        "en": "Franz Tamayo Private University (UNIFRANZ)"
+      },
+      "year": { "es": "01/11/2026", "en": "11/01/2026" },
+      "hours": { "es": "", "en": "" }
+    },
+    {
+      "name": {
+        "es": "Taller intensivo de Power BI",
+        "en": "Intensive Power BI Workshop"
+      },
+      "issuer": { "es": "Educa CEBIT", "en": "Educa CEBIT" },
+      "year": { "es": "09/02/2026", "en": "02/09/2026" },
+      "hours": { "es": "30 horas", "en": "30 hours" }
+    },
+    {
+      "name": {
+        "es": "Taller intensivo IA para la dirección estratégica",
+        "en": "Intensive AI Workshop for Strategic Management"
+      },
+      "issuer": { "es": "Ciclo Profesional Athenas – CEBIT", "en": "Athenas Professional Cycle – CEBIT" },
+      "year": { "es": "09/02/2026", "en": "02/09/2026" },
+      "hours": { "es": "30 horas", "en": "30 hours" }
+    },
+    {
+      "name": {
+        "es": "Construye una app FullStack con Next.JS, Prisma y Shadcn/UI",
+        "en": "Build a FullStack App with Next.JS, Prisma and Shadcn/UI"
       },
       "issuer": { "es": "Ecosistema Tech", "en": "Ecosistema Tech" },
-      "year": { "es": "03/06/2024", "en": "06/03/2024" },
+      "year": { "es": "03/11/2025", "en": "11/03/2025" },
+      "hours": { "es": "", "en": "" }
+    },
+    {
+      "name": {
+        "es": "Capacitación: Aprende a crear y mantener tu negocio",
+        "en": "Training: Learn to Create and Sustain Your Business"
+      },
+      "issuer": { "es": "Coca Cola", "en": "Coca Cola" },
+      "year": { "es": "03/11/2025", "en": "11/03/2025" },
+      "hours": { "es": "", "en": "" }
+    },
+    {
+      "name": { "es": "Introducción al desarrollo web", "en": "Introduction to Web Development" },
+      "issuer": { "es": "Desafío Latam", "en": "Desafío Latam" },
+      "year": { "es": "09/11/2024", "en": "11/09/2024" },
+      "hours": { "es": "", "en": "" }
+    },
+    {
+      "name": { "es": "C# (Básico)", "en": "C# (Basic)" },
+      "issuer": { "es": "HackerRank", "en": "HackerRank" },
+      "year": { "es": "04/11/2024", "en": "11/04/2024" },
       "hours": { "es": "", "en": "" }
     },
     {
       "name": { "es": "Taller de Figma", "en": "Figma Workshop" },
       "issuer": { "es": "Desafío Latam", "en": "Desafío Latam" },
       "year": { "es": "23/09/2024", "en": "09/23/2024" },
-      "hours": { "es": "", "en": "" }
-    },
-    {
-      "name": { "es": "Power BI Desde Cero", "en": "Power BI From Scratch" },
-      "issuer": { "es": "Ecosistema Tech", "en": "Ecosistema Tech" },
-      "year": { "es": "03/06/2024", "en": "06/03/2024" },
       "hours": { "es": "", "en": "" }
     },
     {
@@ -595,40 +955,106 @@
       "hours": { "es": "", "en": "" }
     },
     {
-      "name": { "es": "C# (Básico)", "en": "C# (Basic)" },
-      "issuer": { "es": "HackerRank", "en": "HackerRank" },
-      "year": { "es": "04/11/2024", "en": "11/04/2024" },
+      "name": {
+        "es": "Diseño + IA: Como convertirte en un UX/UI todo terreno",
+        "en": "Design + AI: Become a Versatile UX/UI Professional"
+      },
+      "issuer": { "es": "Ecosistema Tech", "en": "Ecosistema Tech" },
+      "year": { "es": "03/06/2024", "en": "06/03/2024" },
       "hours": { "es": "", "en": "" }
     },
     {
-      "name": { "es": "Introducción al desarrollo web", "en": "Introduction to Web Development" },
-      "issuer": { "es": "Desafío Latam", "en": "Desafío Latam" },
-      "year": { "es": "09/11/2024", "en": "11/09/2024" },
+      "name": { "es": "Power BI Desde Cero", "en": "Power BI From Scratch" },
+      "issuer": { "es": "Ecosistema Tech", "en": "Ecosistema Tech" },
+      "year": { "es": "03/06/2024", "en": "06/03/2024" },
       "hours": { "es": "", "en": "" }
     },
     {
       "name": { "es": "Cloud computing", "en": "Cloud Computing" },
-      "issuer": { "es": "Google Activate", "en": "Google Activate" },
+      "issuer": { "es": "Google Actívate", "en": "Google Actívate" },
       "year": { "es": "20/12/2023", "en": "12/20/2023" },
       "hours": { "es": "40 horas", "en": "40 hours" }
     },
     {
       "name": {
-        "es": "Construye una app FullStack con Next.JS, Prisma y Shadcn/CN",
-        "en": "Build a FullStack App with Next.JS, Prisma and Shadcn/CN"
+        "es": "II Convención internacional de Ingeniería de Sistemas (Tendencias en Inteligencia Artificial)",
+        "en": "II International Systems Engineering Convention (Artificial Intelligence Trends)"
       },
-      "issuer": { "es": "Ecosistema Tech", "en": "Ecosistema Tech" },
-      "year": { "es": "03/11/2025", "en": "11/03/2025" },
+      "issuer": {
+        "es": "Universidad Adventista de Bolivia (UAB)",
+        "en": "Adventist University of Bolivia (UAB)"
+      },
+      "year": { "es": "22/10/2023", "en": "10/22/2023" },
+      "hours": { "es": "13 horas", "en": "13 hours" }
+    },
+    {
+      "name": {
+        "es": "XXI Jornada de capacitación docente (Proceso de evaluación basado en competencias)",
+        "en": "XXI Teacher Training Conference (Competency-Based Assessment Process)"
+      },
+      "issuer": {
+        "es": "Universidad Adventista de Bolivia (UAB)",
+        "en": "Adventist University of Bolivia (UAB)"
+      },
+      "year": { "es": "07/02/2023", "en": "02/07/2023" },
+      "hours": { "es": "5 horas", "en": "5 hours" }
+    },
+    {
+      "name": { "es": "Desarrollo de apps móviles", "en": "Mobile App Development" },
+      "issuer": {
+        "es": "Google Actívate / Universidad Complutense de Madrid",
+        "en": "Google Actívate / Complutense University of Madrid"
+      },
+      "year": { "es": "10/01/2023", "en": "01/10/2023" },
+      "hours": { "es": "40 horas", "en": "40 hours" }
+    },
+    {
+      "name": {
+        "es": "Jalasoft Certified Software Development Professional",
+        "en": "Jalasoft Certified Software Development Professional"
+      },
+      "issuer": { "es": "Fundación Jala / Jalasoft", "en": "Jala Foundation / Jalasoft" },
+      "year": { "es": "30/12/2022", "en": "12/30/2022" },
+      "hours": { "es": "", "en": "" }
+    },
+    {
+      "name": { "es": "Conversational English Skills", "en": "Conversational English Skills" },
+      "issuer": { "es": "Tsinghua University (Coursera)", "en": "Tsinghua University (Coursera)" },
+      "year": { "es": "19/11/2022", "en": "11/19/2022" },
       "hours": { "es": "", "en": "" }
     },
     {
       "name": {
-        "es": "Capacitación: Aprende a crear y mantener tu negocio",
-        "en": "Training: Learn to Create and Sustain Your Business"
+        "es": "Word Forms and Simple Present Tense",
+        "en": "Word Forms and Simple Present Tense"
       },
-      "issuer": { "es": "Coca Cola", "en": "Coca Cola" },
-      "year": { "es": "03/11/2025", "en": "11/03/2025" },
+      "issuer": {
+        "es": "University of California, Irvine (Coursera)",
+        "en": "University of California, Irvine (Coursera)"
+      },
+      "year": { "es": "16/06/2022", "en": "06/16/2022" },
       "hours": { "es": "", "en": "" }
+    },
+    {
+      "name": {
+        "es": "Protege tu negocio: ciberseguridad en el teletrabajo",
+        "en": "Protect Your Business: Cybersecurity for Remote Work"
+      },
+      "issuer": { "es": "Google Actívate", "en": "Google Actívate" },
+      "year": { "es": "23/07/2021", "en": "07/23/2021" },
+      "hours": { "es": "2 horas", "en": "2 hours" }
+    },
+    {
+      "name": {
+        "es": "Webinar internacional de sistema braille",
+        "en": "International Webinar on Braille System"
+      },
+      "issuer": {
+        "es": "Red Internacional de Promotores ODS",
+        "en": "International Network of SDG Promoters"
+      },
+      "year": { "es": "29/06/2021", "en": "06/29/2021" },
+      "hours": { "es": "5 horas", "en": "5 hours" }
     },
     {
       "name": { "es": "Scrum Fundamentals", "en": "Scrum Fundamentals" },
@@ -638,60 +1064,12 @@
     },
     {
       "name": {
-        "es": "Curso de Robótica con Arduino",
-        "en": "Educational Robotics Course with Arduino"
+        "es": "Primer Congreso Internacional de Seguridad Informática",
+        "en": "1st International Cybersecurity Congress"
       },
-      "issuer": { "es": "TecBolivia", "en": "TecBolivia" },
-      "year": { "es": "29/01/2016", "en": "01/29/2016" },
-      "hours": { "es": "", "en": "" }
-    },
-    {
-      "name": { "es": "Expositora en Feria de Robótica", "en": "Speaker at Robotics Fair" },
-      "issuer": { "es": "INFocal", "en": "INFocal" },
-      "year": { "es": "29/10/2016", "en": "10/29/2016" },
-      "hours": { "es": "", "en": "" }
-    },
-    {
-      "name": {
-        "es": "Conferencia de tecnología, investigación e innovación",
-        "en": "Conference on Technology, Research and Innovation"
-      },
-      "issuer": {
-        "es": "Escuela Militar de Ingeniería (EMI)",
-        "en": "Military School of Engineering (EMI)"
-      },
-      "year": { "es": "01/03/2017", "en": "03/01/2017" },
-      "hours": { "es": "10 horas", "en": "10 hours" }
-    },
-    {
-      "name": {
-        "es": "1ra Conferencia Internacional de Ciberseguridad",
-        "en": "1st International Cybersecurity Conference"
-      },
-      "issuer": {
-        "es": "Escuela Militar de Ingeniería (EMI)",
-        "en": "Military School of Engineering (EMI)"
-      },
-      "year": { "es": "18/06/2017", "en": "06/18/2017" },
-      "hours": { "es": "10 horas", "en": "10 hours" }
-    },
-    {
-      "name": { "es": "Nivel básico 1 de coreano", "en": "Korean Level 1" },
-      "issuer": { "es": "KOICA", "en": "KOICA" },
-      "year": { "es": "07/07/2017", "en": "07/07/2017" },
-      "hours": { "es": "90 horas", "en": "90 hours" }
-    },
-    {
-      "name": {
-        "es": "Congreso Internacional de Ingeniería de Sistemas, Informática y Telecomunicaciones",
-        "en": "International Congress of Systems, Informatics and Telecommunications"
-      },
-      "issuer": {
-        "es": "Escuela Militar de Ingeniería (EMI)",
-        "en": "Military School of Engineering (EMI)"
-      },
-      "year": { "es": "06/05/2016", "en": "06/05/2016" },
-      "hours": { "es": "60 horas", "en": "60 hours" }
+      "issuer": { "es": "AGETIC", "en": "AGETIC" },
+      "year": { "es": "04/10/2019", "en": "10/04/2019" },
+      "hours": { "es": "20 horas", "en": "20 hours" }
     },
     {
       "name": {
@@ -707,15 +1085,6 @@
     },
     {
       "name": {
-        "es": "Primer Congreso Internacional de Seguridad Informática",
-        "en": "1st International Cybersecurity Congress"
-      },
-      "issuer": { "es": "AGETIC", "en": "AGETIC" },
-      "year": { "es": "04/10/2019", "en": "10/04/2019" },
-      "hours": { "es": "20 horas", "en": "20 hours" }
-    },
-    {
-      "name": {
         "es": "Segundo Congreso Internacional de Seguridad Informática",
         "en": "2nd International Cybersecurity Congress"
       },
@@ -724,103 +1093,67 @@
       "hours": { "es": "20 horas", "en": "20 hours" }
     },
     {
-      "name": {
-        "es": "Webinar internacional de sistema braile",
-        "en": "International Webinar on Braille System"
-      },
-      "issuer": {
-        "es": "Red Internacional de Promotores ODS",
-        "en": "International Network of SDG Promoters"
-      },
-      "year": { "es": "29/06/2021", "en": "06/29/2021" },
-      "hours": { "es": "5 horas", "en": "5 hours" }
+      "name": { "es": "Nivel básico 1 de coreano", "en": "Korean Level 1" },
+      "issuer": { "es": "KOICA", "en": "KOICA" },
+      "year": { "es": "07/07/2017", "en": "07/07/2017" },
+      "hours": { "es": "90 horas", "en": "90 hours" }
     },
     {
       "name": {
-        "es": "Protege tu negocio: ciberseguridad en el teletrabajo",
-        "en": "Protect Your Business: Cybersecurity for Remote Work"
+        "es": "1ra Conferencia Internacional de Ciberseguridad",
+        "en": "1st International Cybersecurity Conference"
       },
-      "issuer": { "es": "Google Activate", "en": "Google Activate" },
-      "year": { "es": "23/07/2021", "en": "07/23/2021" },
-      "hours": { "es": "2 horas", "en": "2 hours" }
+      "issuer": {
+        "es": "Escuela Militar de Ingeniería (EMI)",
+        "en": "Military School of Engineering (EMI)"
+      },
+      "year": { "es": "18/06/2017", "en": "06/18/2017" },
+      "hours": { "es": "10 horas", "en": "10 hours" }
     },
     {
       "name": {
-        "es": "Word Forms and Simple Present Tense",
-        "en": "Word Forms and Simple Present Tense"
+        "es": "Conferencia de tecnología, investigación e innovación",
+        "en": "Conference on Technology, Research and Innovation"
       },
       "issuer": {
-        "es": "University of California, Irvine",
-        "en": "University of California, Irvine"
+        "es": "Escuela Militar de Ingeniería (EMI)",
+        "en": "Military School of Engineering (EMI)"
       },
-      "year": { "es": "16/06/2022", "en": "06/16/2022" },
+      "year": { "es": "01/03/2017", "en": "03/01/2017" },
+      "hours": { "es": "10 horas", "en": "10 hours" }
+    },
+    {
+      "name": {
+        "es": "Congreso Internacional de Ingeniería de Sistemas, Informática y Telecomunicaciones",
+        "en": "International Congress of Systems, Informatics and Telecommunications"
+      },
+      "issuer": {
+        "es": "Escuela Militar de Ingeniería (EMI)",
+        "en": "Military School of Engineering (EMI)"
+      },
+      "year": { "es": "06/05/2016", "en": "05/06/2016" },
+      "hours": { "es": "60 horas", "en": "60 hours" }
+    },
+    {
+      "name": {
+        "es": "Técnico en Hardware y Software en Telefonía Móvil",
+        "en": "Mobile Phone Hardware and Software Technician"
+      },
+      "issuer": {
+        "es": "Centro de Enseñanza e Innovación Tecnológica (UMSS)",
+        "en": "Center of Teaching and Technological Innovation (UMSS)"
+      },
+      "year": { "es": "29/02/2016 - 25/03/2016", "en": "02/29/2016 - 03/25/2016" },
       "hours": { "es": "", "en": "" }
     },
     {
-      "name": { "es": "Conversational English Skills", "en": "Conversational English Skills" },
-      "issuer": { "es": "Tsinghua University", "en": "Tsinghua University" },
-      "year": { "es": "19/11/2022", "en": "11/19/2022" },
-      "hours": { "es": "", "en": "" }
-    },
-    {
-      "name": { "es": "Desarrollo de apps móviles", "en": "Mobile App Development" },
-      "issuer": { "es": "Google Activate", "en": "Google Activate" },
-      "year": { "es": "10/01/2023", "en": "01/10/2023" },
+      "name": {
+        "es": "Curso de Robótica Educativa con Arduino",
+        "en": "Educational Robotics Course with Arduino"
+      },
+      "issuer": { "es": "TecBolivia", "en": "TecBolivia" },
+      "year": { "es": "29/01/2016", "en": "01/29/2016" },
       "hours": { "es": "40 horas", "en": "40 hours" }
-    },
-    {
-      "name": {
-        "es": "XXI Jornada de capacitación docente (Evaluación basada en competencias)",
-        "en": "XXI Teacher Training Conference (Competency-Based Evaluation)"
-      },
-      "issuer": {
-        "es": "Universidad Adventista de Bolivia (UAB)",
-        "en": "Adventist University of Bolivia (UAB)"
-      },
-      "year": { "es": "07/02/2023", "en": "02/07/2023" },
-      "hours": { "es": "5 horas", "en": "5 hours" }
-    },
-    {
-      "name": {
-        "es": "II Convención internacional de Ingeniería de Sistemas (Tendencias en IA)",
-        "en": "II International Systems Engineering Convention (AI Trends)"
-      },
-      "issuer": {
-        "es": "Universidad Adventista de Bolivia (UAB)",
-        "en": "Adventist University of Bolivia (UAB)"
-      },
-      "year": { "es": "22/10/2023", "en": "10/22/2023" },
-      "hours": { "es": "13 horas", "en": "13 hours" }
-    },
-    {
-      "name": {
-        "es": "Workshop MCP con IA para detectar errores en Pull Requests",
-        "en": "MCP Server Workshop with AI for Pull Request Error Detection"
-      },
-      "issuer": {
-        "es": "Universidad Adventista de Bolivia (UAB)",
-        "en": "Adventist University of Bolivia (UAB)"
-      },
-      "year": { "es": "27/10/2025", "en": "10/27/2025" },
-      "hours": { "es": "", "en": "" }
-    },
-    {
-      "name": {
-        "es": "Taller intensivo de Power BI",
-        "en": "Intensive Power BI Workshop"
-      },
-      "issuer": { "es": "Educa Cebit", "en": "Educa Cebit" },
-      "year": { "es": "09/02/2026", "en": "02/09/2026" },
-      "hours": { "es": "30 horas", "en": "30 hours" }
-    },
-    {
-      "name": {
-        "es": "Taller intensivo IA para la direccion estrategica",
-        "en": "Intensive AI Workshop for Strategic Management"
-      },
-      "issuer": { "es": "Educa Cebit", "en": "Educa Cebit" },
-      "year": { "es": "09/02/2026", "en": "02/09/2026" },
-      "hours": { "es": "30 horas", "en": "30 hours" }
     }
   ]
 }
